@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-05 20:18:04 UTC
+# updated: 2026-12-06 02:14:22 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -670,7 +670,7 @@ proxies:
   client-fingerprint: chrome
   name: 🇺🇸US-15
 - type: vmess
-  server: 104.18.42.163
+  server: 172.64.145.93
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -684,8 +684,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-  client-fingerprint: chrome
-  name: 🇺🇸US-16
+  name: 🇺🇸US-17
 - type: vless
   server: help1.digikala-aparat-zula.com
   port: 443
@@ -728,16 +727,16 @@ proxies:
   - h3
   name: 🇺🇸US-19
 - type: vless
-  server: cc.88-02.kdns.fr
+  server: ccc.88-02.kdns.fr
   port: 443
   uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: cc.88-02.kdns.fr
+  servername: ccc.88-02.kdns.fr
   alpn:
   - h3
-  name: 🇺🇸US-21
+  name: 🇺🇸US-20
 - type: vless
   server: 217.60.57.76
   port: 8443
@@ -830,6 +829,18 @@ proxies:
   - http/1.1
   name: 🇺🇸US-24
 - type: vless
+  server: vless3.gem-audio2.us.ci
+  port: 443
+  uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: vless3.gem-audio2.us.ci
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+  name: 🇺🇸US-25
+- type: vless
   server: 0.1127-05.ccwu.cc
   port: 443
   uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
@@ -921,6 +932,22 @@ proxies:
   - h2
   - http/1.1
   name: 🇩🇴DO-01
+- type: vless
+  server: sssss.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: sssss.55-p1.kdns.fr
+  network: grpc
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  name: 🇺🇸US-27
 - type: vless
   server: 172.67.67.89
   port: 443
@@ -2320,17 +2347,6 @@ proxies:
   - h3
   name: 🇺🇸US-84
 - type: vless
-  server: 7.02o.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: 7.02o.ccwu.cc
-  alpn:
-  - h3
-  name: 🇺🇸US-85
-- type: vless
   server: 188.114.97.6
   port: 443
   uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
@@ -2369,27 +2385,16 @@ proxies:
   client-fingerprint: android
   name: 🇺🇸US-87
 - type: vless
-  server: ddddd.044444444.xyz
+  server: aaaaa.02o.ccwu.cc
   port: 443
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: ddddd.044444444.xyz
+  servername: aaaaa.02o.ccwu.cc
   alpn:
   - h3
-  name: 🇺🇸US-88
-- type: vless
-  server: eeeeeeee.oooo-2.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: eeeeeeee.oooo-2.ccwu.cc
-  alpn:
-  - h3
-  name: 🇺🇸US-89
+  name: 🇺🇸US-90
 - type: vless
   server: free.fugui.lol
   port: 54075
@@ -2404,6 +2409,17 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: random
   name: 🇹🇼TW-02
+- type: vless
+  server: eee.oooo-2.ccwu.cc
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: eee.oooo-2.ccwu.cc
+  alpn:
+  - h3
+  name: 🇺🇸US-92
 - type: vmess
   server: 104.21.0.1
   port: 80
@@ -2418,21 +2434,16 @@ proxies:
       Host: vmess.lbw666.dpdns.org
   name: 🇺🇸US-93
 - type: vless
-  server: s.55-p1.kdns.fr
+  server: ddddddd.044444444.xyz
   port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: s.55-p1.kdns.fr
-  network: grpc
-  grpc-opts:
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  client-fingerprint: chrome
+  servername: ddddddd.044444444.xyz
   alpn:
-  - h2
-  - http/1.1
-  name: 🇺🇸US-94
+  - h3
+  name: 🇺🇸US-95
 - type: vless
   server: relay-nl.api.fx-srv.org
   port: 8443
@@ -2737,22 +2748,6 @@ proxies:
   alpn:
   - http/1.1
   name: 🇺🇸US-106
-- type: vmess
-  server: 104.21.80.180
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  name: 🇺🇸US-107
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2798,11 +2793,11 @@ proxy-groups:
   - 🇺🇸US-13
   - 🇺🇸US-14
   - 🇺🇸US-15
-  - 🇺🇸US-16
+  - 🇺🇸US-17
   - 🇨🇷CR-01
   - 🇺🇸US-18
   - 🇺🇸US-19
-  - 🇺🇸US-21
+  - 🇺🇸US-20
   - 🇮🇹IT-11
   - 🇩🇪DE-01
   - 🇳🇪NE-01
@@ -2810,6 +2805,7 @@ proxy-groups:
   - 🇱🇹LT-01
   - 🇺🇸US-23
   - 🇺🇸US-24
+  - 🇺🇸US-25
   - 🇺🇸US-26
   - 🇳🇱NL-03
   - 🇷🇺RU-05
@@ -2817,6 +2813,7 @@ proxy-groups:
   - 🇪🇪EE-02
   - 🇪🇪EE-03
   - 🇩🇴DO-01
+  - 🇺🇸US-27
   - 🇺🇸US-28
   - 🇺🇸US-29
   - 🇪🇪EE-04
@@ -2922,15 +2919,14 @@ proxy-groups:
   - 🇺🇸US-81
   - 🇺🇸US-83
   - 🇺🇸US-84
-  - 🇺🇸US-85
   - 🇨🇦CA-08
   - 🇺🇸US-86
   - 🇺🇸US-87
-  - 🇺🇸US-88
-  - 🇺🇸US-89
+  - 🇺🇸US-90
   - 🇹🇼TW-02
+  - 🇺🇸US-92
   - 🇺🇸US-93
-  - 🇺🇸US-94
+  - 🇺🇸US-95
   - 🇳🇱NL-12
   - 🇳🇱NL-13
   - 🇩🇪DE-15
@@ -2958,7 +2954,6 @@ proxy-groups:
   - 🇩🇪DE-18
   - 🇪🇸ES-04
   - 🇺🇸US-106
-  - 🇺🇸US-107
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3004,11 +2999,11 @@ proxy-groups:
   - 🇺🇸US-13
   - 🇺🇸US-14
   - 🇺🇸US-15
-  - 🇺🇸US-16
+  - 🇺🇸US-17
   - 🇨🇷CR-01
   - 🇺🇸US-18
   - 🇺🇸US-19
-  - 🇺🇸US-21
+  - 🇺🇸US-20
   - 🇮🇹IT-11
   - 🇩🇪DE-01
   - 🇳🇪NE-01
@@ -3016,6 +3011,7 @@ proxy-groups:
   - 🇱🇹LT-01
   - 🇺🇸US-23
   - 🇺🇸US-24
+  - 🇺🇸US-25
   - 🇺🇸US-26
   - 🇳🇱NL-03
   - 🇷🇺RU-05
@@ -3023,6 +3019,7 @@ proxy-groups:
   - 🇪🇪EE-02
   - 🇪🇪EE-03
   - 🇩🇴DO-01
+  - 🇺🇸US-27
   - 🇺🇸US-28
   - 🇺🇸US-29
   - 🇪🇪EE-04
@@ -3128,15 +3125,14 @@ proxy-groups:
   - 🇺🇸US-81
   - 🇺🇸US-83
   - 🇺🇸US-84
-  - 🇺🇸US-85
   - 🇨🇦CA-08
   - 🇺🇸US-86
   - 🇺🇸US-87
-  - 🇺🇸US-88
-  - 🇺🇸US-89
+  - 🇺🇸US-90
   - 🇹🇼TW-02
+  - 🇺🇸US-92
   - 🇺🇸US-93
-  - 🇺🇸US-94
+  - 🇺🇸US-95
   - 🇳🇱NL-12
   - 🇳🇱NL-13
   - 🇩🇪DE-15
@@ -3164,7 +3160,6 @@ proxy-groups:
   - 🇩🇪DE-18
   - 🇪🇸ES-04
   - 🇺🇸US-106
-  - 🇺🇸US-107
 - name: 🎬 视频
   type: select
   proxies:
@@ -3196,13 +3191,14 @@ proxy-groups:
   - 🇨🇷CR-01
   - 🇺🇸US-18
   - 🇺🇸US-19
-  - 🇺🇸US-21
+  - 🇺🇸US-20
   - 🇮🇹IT-11
   - 🇳🇪NE-01
   - 🇫🇷FR-01
   - 🇱🇹LT-01
   - 🇺🇸US-23
   - 🇺🇸US-24
+  - 🇺🇸US-25
   - 🇺🇸US-26
   - 🇳🇱NL-03
   - 🇷🇺RU-05
@@ -3210,6 +3206,7 @@ proxy-groups:
   - 🇪🇪EE-02
   - 🇪🇪EE-03
   - 🇩🇴DO-01
+  - 🇺🇸US-27
   - 🇺🇸US-28
   - 🇺🇸US-29
   - 🇪🇪EE-04
@@ -3303,14 +3300,13 @@ proxy-groups:
   - 🇺🇸US-81
   - 🇺🇸US-83
   - 🇺🇸US-84
-  - 🇺🇸US-85
   - 🇨🇦CA-08
   - 🇺🇸US-86
   - 🇺🇸US-87
-  - 🇺🇸US-88
-  - 🇺🇸US-89
+  - 🇺🇸US-90
   - 🇹🇼TW-02
-  - 🇺🇸US-94
+  - 🇺🇸US-92
+  - 🇺🇸US-95
   - 🇳🇱NL-12
   - 🇩🇪DE-15
   - 🇯🇵JP-05
@@ -3350,13 +3346,15 @@ proxy-groups:
   - 🇺🇸US-13
   - 🇺🇸US-14
   - 🇺🇸US-15
-  - 🇺🇸US-16
+  - 🇺🇸US-17
   - 🇺🇸US-18
   - 🇺🇸US-19
-  - 🇺🇸US-21
+  - 🇺🇸US-20
   - 🇺🇸US-23
   - 🇺🇸US-24
+  - 🇺🇸US-25
   - 🇺🇸US-26
+  - 🇺🇸US-27
   - 🇺🇸US-28
   - 🇺🇸US-29
   - 🇺🇸US-30
@@ -3395,13 +3393,12 @@ proxy-groups:
   - 🇺🇸US-81
   - 🇺🇸US-83
   - 🇺🇸US-84
-  - 🇺🇸US-85
   - 🇺🇸US-86
   - 🇺🇸US-87
-  - 🇺🇸US-88
-  - 🇺🇸US-89
+  - 🇺🇸US-90
+  - 🇺🇸US-92
   - 🇺🇸US-93
-  - 🇺🇸US-94
+  - 🇺🇸US-95
   - 🇺🇸US-97
   - 🇺🇸US-98
   - 🇺🇸US-100
@@ -3411,7 +3408,6 @@ proxy-groups:
   - 🇺🇸US-104
   - 🇺🇸US-105
   - 🇺🇸US-106
-  - 🇺🇸US-107
 - name: 🇷🇺 俄罗斯
   type: url-test
   url: https://www.youtube.com/generate_204
