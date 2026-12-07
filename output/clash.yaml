@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-07 02:25:42 UTC
+# updated: 2026-12-07 13:03:06 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -443,7 +443,7 @@ proxies:
   encryption: none
   servername: hk010.zestapp778.com
 - type: vless
-  name: 🇵🇱PL-01
+  name: 🇽🇽XX-10
   server: cz.pythonmakemigreat.wiki
   port: 61374
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
@@ -526,7 +526,7 @@ proxies:
   servername: firefox.com
   fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
 - type: vless
-  name: 🇽🇽XX-10
+  name: 🇽🇽XX-11
   server: nl-s-2.pythonmakemigreat.wiki
   port: 61374
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
@@ -548,7 +548,7 @@ proxies:
   encryption: none
   servername: nl-s-2.pythonmakemigreat.wiki
 - type: vless
-  name: 🇽🇽XX-11
+  name: 🇽🇽XX-12
   server: se-2.pythonsetupbib.online
   port: 61374
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
@@ -666,7 +666,7 @@ proxies:
   client-fingerprint: chrome
   name: 🇺🇸US-14
 - type: vmess
-  server: 104.18.42.163
+  server: 172.64.145.93
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -680,8 +680,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-  client-fingerprint: chrome
-  name: 🇺🇸US-15
+  name: 🇺🇸US-16
 - type: vmess
   server: 172.67.190.164
   port: 443
@@ -1482,16 +1481,16 @@ proxies:
   client-fingerprint: chrome
   name: 🇨🇷CR-01
 - type: vless
-  server: cccc.88-02.kdns.fr
+  server: ccc.88-02.kdns.fr
   port: 443
   uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: cccc.88-02.kdns.fr
+  servername: ccc.88-02.kdns.fr
   alpn:
   - h3
-  name: 🇺🇸US-61
+  name: 🇺🇸US-62
 - type: ss
   server: 47.254.171.1
   port: 443
@@ -1534,6 +1533,18 @@ proxies:
       Host: g6zw28emu0as.pages.dev
   client-fingerprint: chrome
   name: 🇺🇸US-64
+- type: vless
+  server: vless3.gem-audio2.us.ci
+  port: 443
+  uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: vless3.gem-audio2.us.ci
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+  name: 🇺🇸US-65
 - type: vless
   server: 0.1127-05.ccwu.cc
   port: 443
@@ -1693,6 +1704,21 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: edge
   name: 🇷🇺RU-08
+- type: vless
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  uuid: 33ba1733-297d-4418-aa6e-be9e70054662
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+  client-fingerprint: chrome
+  name: 🇺🇸US-72
 - type: vless
   server: 3.02o.ccwu.cc
   port: 443
@@ -1894,6 +1920,17 @@ proxies:
   ws-opts:
     path: /ws
   name: 🇺🇸US-84
+- type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+  name: 🇺🇸US-88
 - type: vless
   server: 104.19.45.16
   port: 2096
@@ -2339,7 +2376,7 @@ proxies:
   grpc-opts:
     grpc-service-name: 7b9452553f64
   client-fingerprint: firefox
-  name: 🇩🇪DE-22
+  name: 🇪🇪EE-04
 - type: vless
   server: 1cdc5at.es4.nodegate.club
   port: 443
@@ -2354,19 +2391,6 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   name: 🇷🇺RU-14
-- type: vless
-  server: bd5102t.de21.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: bd5102t.de21.nodegate.club
-  reality-opts:
-    public-key: Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c
-    short-id: f1e461de00591667
-  client-fingerprint: firefox
-  name: 🇩🇪DE-23
 - type: vless
   server: bdc5a0t.lt3.h1clayd.click
   port: 443
@@ -2392,7 +2416,7 @@ proxies:
     public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
     short-id: 46ec3354b646c793
   client-fingerprint: firefox
-  name: 🇵🇱PL-02
+  name: 🇵🇱PL-01
 - type: vless
   server: 45.15.179.54
   port: 443
@@ -2668,6 +2692,20 @@ proxies:
   skip-cert-verify: false
   sni: speedtestmark.com
   name: 🇳🇱NL-07
+- type: vless
+  server: 153.56.231.249
+  port: 443
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: 3dbd67t.pl11.hopnode.icu
+  reality-opts:
+    public-key: wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc
+    short-id: 9f1abc4b96082001
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  name: 🇩🇪DE-22
 - type: ss
   server: 51.222.141.125
   port: 445
@@ -2690,43 +2728,6 @@ proxies:
       Host: fgzb39ezu86s.ycz7syeeu3is.workers.dev
   client-fingerprint: unsafe
   name: 🇺🇸US-104
-- type: ss
-  server: 79.127.184.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇭CH-01
-- type: vless
-  server: 104.21.74.214
-  port: 2096
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: levikoconfig.levikogjgfdd.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: levikoconfig.levikogjgfdd.ir
-  client-fingerprint: chrome
-  name: 🇺🇸US-105
-- type: vless
-  server: 104.26.4.57
-  port: 2087
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: c7dabe95.proxy-978.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-  client-fingerprint: random
-  name: 🇺🇸US-106
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2759,12 +2760,12 @@ proxy-groups:
   - 🇷🇺RU-03
   - 🇽🇽XX-08
   - 🇭🇰HK-10
-  - 🇵🇱PL-01
+  - 🇽🇽XX-10
   - 🇮🇷IR-01
   - 🇺🇸US-09
   - 🇺🇸US-10
-  - 🇽🇽XX-10
   - 🇽🇽XX-11
+  - 🇽🇽XX-12
   - 🇺🇸US-11
   - 🇳🇱NL-02
   - 🇺🇸US-12
@@ -2772,7 +2773,7 @@ proxy-groups:
   - 🇩🇪DE-01
   - 🇺🇸US-13
   - 🇺🇸US-14
-  - 🇺🇸US-15
+  - 🇺🇸US-16
   - 🇺🇸US-17
   - 🇳🇪NE-01
   - 🇺🇸US-18
@@ -2832,11 +2833,12 @@ proxy-groups:
   - 🇺🇸US-59
   - 🇺🇸US-60
   - 🇨🇷CR-01
-  - 🇺🇸US-61
+  - 🇺🇸US-62
   - 🇩🇪DE-07
   - 🇩🇪DE-08
   - 🇫🇷FR-01
   - 🇺🇸US-64
+  - 🇺🇸US-65
   - 🇺🇸US-66
   - 🇷🇺RU-06
   - 🇮🇷IR-05
@@ -2849,6 +2851,7 @@ proxy-groups:
   - 🇺🇸US-71
   - 🇷🇺RU-07
   - 🇷🇺RU-08
+  - 🇺🇸US-72
   - 🇺🇸US-73
   - 🇮🇳IN-01
   - 🇺🇸US-74
@@ -2865,6 +2868,7 @@ proxy-groups:
   - 🇺🇸US-82
   - 🇺🇸US-83
   - 🇺🇸US-84
+  - 🇺🇸US-88
   - 🇺🇸US-89
   - 🇹🇼TW-01
   - 🇹🇼TW-02
@@ -2898,11 +2902,10 @@ proxy-groups:
   - 🇸🇪SE-03
   - 🇯🇵JP-05
   - 🇩🇪DE-21
-  - 🇩🇪DE-22
+  - 🇪🇪EE-04
   - 🇷🇺RU-14
-  - 🇩🇪DE-23
   - 🇦🇹AT-01
-  - 🇵🇱PL-02
+  - 🇵🇱PL-01
   - 🇷🇺RU-16
   - 🇸🇪SE-04
   - 🇫🇮FI-04
@@ -2928,11 +2931,9 @@ proxy-groups:
   - 🇭🇰HK-15
   - 🇺🇸US-103
   - 🇳🇱NL-07
+  - 🇩🇪DE-22
   - 🇨🇦CA-10
   - 🇺🇸US-104
-  - 🇨🇭CH-01
-  - 🇺🇸US-105
-  - 🇺🇸US-106
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2965,12 +2966,12 @@ proxy-groups:
   - 🇷🇺RU-03
   - 🇽🇽XX-08
   - 🇭🇰HK-10
-  - 🇵🇱PL-01
+  - 🇽🇽XX-10
   - 🇮🇷IR-01
   - 🇺🇸US-09
   - 🇺🇸US-10
-  - 🇽🇽XX-10
   - 🇽🇽XX-11
+  - 🇽🇽XX-12
   - 🇺🇸US-11
   - 🇳🇱NL-02
   - 🇺🇸US-12
@@ -2978,7 +2979,7 @@ proxy-groups:
   - 🇩🇪DE-01
   - 🇺🇸US-13
   - 🇺🇸US-14
-  - 🇺🇸US-15
+  - 🇺🇸US-16
   - 🇺🇸US-17
   - 🇳🇪NE-01
   - 🇺🇸US-18
@@ -3038,11 +3039,12 @@ proxy-groups:
   - 🇺🇸US-59
   - 🇺🇸US-60
   - 🇨🇷CR-01
-  - 🇺🇸US-61
+  - 🇺🇸US-62
   - 🇩🇪DE-07
   - 🇩🇪DE-08
   - 🇫🇷FR-01
   - 🇺🇸US-64
+  - 🇺🇸US-65
   - 🇺🇸US-66
   - 🇷🇺RU-06
   - 🇮🇷IR-05
@@ -3055,6 +3057,7 @@ proxy-groups:
   - 🇺🇸US-71
   - 🇷🇺RU-07
   - 🇷🇺RU-08
+  - 🇺🇸US-72
   - 🇺🇸US-73
   - 🇮🇳IN-01
   - 🇺🇸US-74
@@ -3071,6 +3074,7 @@ proxy-groups:
   - 🇺🇸US-82
   - 🇺🇸US-83
   - 🇺🇸US-84
+  - 🇺🇸US-88
   - 🇺🇸US-89
   - 🇹🇼TW-01
   - 🇹🇼TW-02
@@ -3104,11 +3108,10 @@ proxy-groups:
   - 🇸🇪SE-03
   - 🇯🇵JP-05
   - 🇩🇪DE-21
-  - 🇩🇪DE-22
+  - 🇪🇪EE-04
   - 🇷🇺RU-14
-  - 🇩🇪DE-23
   - 🇦🇹AT-01
-  - 🇵🇱PL-02
+  - 🇵🇱PL-01
   - 🇷🇺RU-16
   - 🇸🇪SE-04
   - 🇫🇮FI-04
@@ -3134,11 +3137,9 @@ proxy-groups:
   - 🇭🇰HK-15
   - 🇺🇸US-103
   - 🇳🇱NL-07
+  - 🇩🇪DE-22
   - 🇨🇦CA-10
   - 🇺🇸US-104
-  - 🇨🇭CH-01
-  - 🇺🇸US-105
-  - 🇺🇸US-106
 - name: 🎬 视频
   type: select
   proxies:
@@ -3156,12 +3157,12 @@ proxy-groups:
   - 🇷🇺RU-03
   - 🇽🇽XX-08
   - 🇭🇰HK-10
-  - 🇵🇱PL-01
+  - 🇽🇽XX-10
   - 🇮🇷IR-01
   - 🇺🇸US-09
   - 🇺🇸US-10
-  - 🇽🇽XX-10
   - 🇽🇽XX-11
+  - 🇽🇽XX-12
   - 🇺🇸US-11
   - 🇳🇱NL-02
   - 🇺🇸US-12
@@ -3214,9 +3215,10 @@ proxy-groups:
   - 🇺🇸US-59
   - 🇺🇸US-60
   - 🇨🇷CR-01
-  - 🇺🇸US-61
+  - 🇺🇸US-62
   - 🇫🇷FR-01
   - 🇺🇸US-64
+  - 🇺🇸US-65
   - 🇺🇸US-66
   - 🇷🇺RU-06
   - 🇮🇷IR-05
@@ -3228,6 +3230,7 @@ proxy-groups:
   - 🇩🇪DE-09
   - 🇷🇺RU-07
   - 🇷🇺RU-08
+  - 🇺🇸US-72
   - 🇺🇸US-73
   - 🇮🇳IN-01
   - 🇺🇸US-74
@@ -3274,11 +3277,10 @@ proxy-groups:
   - 🇸🇪SE-03
   - 🇯🇵JP-05
   - 🇩🇪DE-21
-  - 🇩🇪DE-22
+  - 🇪🇪EE-04
   - 🇷🇺RU-14
-  - 🇩🇪DE-23
   - 🇦🇹AT-01
-  - 🇵🇱PL-02
+  - 🇵🇱PL-01
   - 🇷🇺RU-16
   - 🇸🇪SE-04
   - 🇫🇮FI-04
@@ -3295,9 +3297,8 @@ proxy-groups:
   - 🇭🇰HK-15
   - 🇺🇸US-103
   - 🇳🇱NL-07
+  - 🇩🇪DE-22
   - 🇺🇸US-104
-  - 🇺🇸US-105
-  - 🇺🇸US-106
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3316,7 +3317,7 @@ proxy-groups:
   - 🇺🇸US-12
   - 🇺🇸US-13
   - 🇺🇸US-14
-  - 🇺🇸US-15
+  - 🇺🇸US-16
   - 🇺🇸US-17
   - 🇺🇸US-18
   - 🇺🇸US-19
@@ -3347,13 +3348,15 @@ proxy-groups:
   - 🇺🇸US-58
   - 🇺🇸US-59
   - 🇺🇸US-60
-  - 🇺🇸US-61
+  - 🇺🇸US-62
   - 🇺🇸US-64
+  - 🇺🇸US-65
   - 🇺🇸US-66
   - 🇺🇸US-67
   - 🇺🇸US-68
   - 🇺🇸US-69
   - 🇺🇸US-71
+  - 🇺🇸US-72
   - 🇺🇸US-73
   - 🇺🇸US-74
   - 🇺🇸US-75
@@ -3366,6 +3369,7 @@ proxy-groups:
   - 🇺🇸US-82
   - 🇺🇸US-83
   - 🇺🇸US-84
+  - 🇺🇸US-88
   - 🇺🇸US-89
   - 🇺🇸US-92
   - 🇺🇸US-94
@@ -3378,8 +3382,6 @@ proxy-groups:
   - 🇺🇸US-102
   - 🇺🇸US-103
   - 🇺🇸US-104
-  - 🇺🇸US-105
-  - 🇺🇸US-106
 - name: 🇩🇪 德国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3405,7 +3407,6 @@ proxy-groups:
   - 🇩🇪DE-20
   - 🇩🇪DE-21
   - 🇩🇪DE-22
-  - 🇩🇪DE-23
 - name: 🇷🇺 俄罗斯
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3520,5 +3521,6 @@ proxy-groups:
   - 🇽🇽XX-08
   - 🇽🇽XX-10
   - 🇽🇽XX-11
+  - 🇽🇽XX-12
 rules:
 - MATCH,🚀 节点选择
