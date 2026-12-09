@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-08 18:04:26 UTC
+# updated: 2026-12-09 05:31:02 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -1194,19 +1194,6 @@ proxies:
     headers:
       Host: vms.lifetime50.workers.dev
   name: 🇺🇸US-43
-- type: vless
-  server: 104.21.23.72
-  port: 8880
-  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
-  udp: true
-  skip-cert-verify: true
-  servername: calm-haze-d105.21-7cd.workers.dev
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SG.CMLiussss.net
-    headers:
-      Host: calm-haze-d105.21-7cd.workers.dev
-  name: 🇺🇸US-44
 - type: vless
   server: 45.131.4.115
   port: 80
@@ -2688,6 +2675,20 @@ proxies:
       Host: c7dabe95.proxy-978.pages.dev
   client-fingerprint: random
   name: 🇺🇸US-113
+- type: vless
+  server: 169.40.42.168
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+  client-fingerprint: ios
+  name: 🇺🇸US-114
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2773,7 +2774,6 @@ proxy-groups:
   - 🇺🇸US-39
   - 🇺🇸US-41
   - 🇺🇸US-43
-  - 🇺🇸US-44
   - 🇮🇷IR-02
   - 🇺🇸US-47
   - 🇨🇦CA-07
@@ -2894,6 +2894,7 @@ proxy-groups:
   - 🇺🇸US-112
   - 🇩🇪DE-22
   - 🇺🇸US-113
+  - 🇺🇸US-114
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2979,7 +2980,6 @@ proxy-groups:
   - 🇺🇸US-39
   - 🇺🇸US-41
   - 🇺🇸US-43
-  - 🇺🇸US-44
   - 🇮🇷IR-02
   - 🇺🇸US-47
   - 🇨🇦CA-07
@@ -3100,6 +3100,7 @@ proxy-groups:
   - 🇺🇸US-112
   - 🇩🇪DE-22
   - 🇺🇸US-113
+  - 🇺🇸US-114
 - name: 🎬 视频
   type: select
   proxies:
@@ -3160,7 +3161,6 @@ proxy-groups:
   - 🇺🇸US-39
   - 🇺🇸US-41
   - 🇺🇸US-43
-  - 🇺🇸US-44
   - 🇮🇷IR-02
   - 🇺🇸US-47
   - 🇨🇦CA-07
@@ -3259,6 +3259,7 @@ proxy-groups:
   - 🇺🇸US-112
   - 🇩🇪DE-22
   - 🇺🇸US-113
+  - 🇺🇸US-114
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3299,7 +3300,6 @@ proxy-groups:
   - 🇺🇸US-39
   - 🇺🇸US-41
   - 🇺🇸US-43
-  - 🇺🇸US-44
   - 🇺🇸US-47
   - 🇺🇸US-48
   - 🇺🇸US-52
@@ -3346,6 +3346,7 @@ proxy-groups:
   - 🇺🇸US-111
   - 🇺🇸US-112
   - 🇺🇸US-113
+  - 🇺🇸US-114
 - name: 🇩🇪 德国
   type: url-test
   url: https://www.youtube.com/generate_204
