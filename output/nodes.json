@@ -234,12 +234,12 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-01",
+    "name": "🇺🇸US-07",
     "type": "vless",
     "server": "3e043ex.de40.hopnode.icu",
     "port": 443,
-    "server_ip": "82.24.145.178",
-    "country": "HK",
+    "server_ip": "84.75.64.145",
+    "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
     "proto_score": null,
@@ -286,7 +286,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-07",
+    "name": "🇺🇸US-08",
     "type": "ss",
     "server": "47.77.202.107",
     "port": 443,
@@ -338,7 +338,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-08",
+    "name": "🇺🇸US-09",
     "type": "vless",
     "server": "172.233.129.172",
     "port": 443,
@@ -403,7 +403,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-02",
+    "name": "🇭🇰HK-01",
     "type": "vmess",
     "server": "47.76.57.83",
     "port": 443,
@@ -468,7 +468,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-09",
+    "name": "🇺🇸US-10",
     "type": "vless",
     "server": "us-tube-01.kolhoz.fuck-rkn.xyz",
     "port": 443,
@@ -481,7 +481,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-03",
+    "name": "🇭🇰HK-02",
     "type": "vmess",
     "server": "2b9hwy8ocx7q74nm.v.3dns.vip",
     "port": 443,
@@ -494,7 +494,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-10",
+    "name": "🇺🇸US-11",
     "type": "vless",
     "server": "172.235.32.253",
     "port": 443,
@@ -572,7 +572,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-11",
+    "name": "🇺🇸US-12",
     "type": "vmess",
     "server": "188.114.99.137",
     "port": 443,
@@ -611,7 +611,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-12",
+    "name": "🇺🇸US-13",
     "type": "vless",
     "server": "38.180.204.189",
     "port": 443,
@@ -624,12 +624,12 @@
     "has_raw_link": true
   },
   {
-    "name": "🇨🇾CY-04",
+    "name": "🇩🇪DE-06",
     "type": "vless",
     "server": "vde.b.qaz.it.com",
     "port": 9543,
-    "server_ip": "195.133.93.179",
-    "country": "CY",
+    "server_ip": "146.103.40.224",
+    "country": "DE",
     "delay_ms": 1,
     "speed_kbps": 0,
     "proto_score": null,
@@ -637,7 +637,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-13",
+    "name": "🇺🇸US-14",
     "type": "vless",
     "server": "sg1.zestapp778.com",
     "port": 56984,
@@ -650,7 +650,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-14",
+    "name": "🇺🇸US-15",
     "type": "vmess",
     "server": "172.67.190.164",
     "port": 443,
@@ -663,7 +663,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-15",
+    "name": "🇺🇸US-16",
     "type": "ss",
     "server": "tinkered-pennies-puppies.freesocks.work",
     "port": 443,
@@ -689,11 +689,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-16",
+    "name": "🇺🇸US-17",
     "type": "vless",
     "server": "yesok42v2.ip4exordir.shop",
     "port": 8880,
-    "server_ip": "203.161.32.252",
+    "server_ip": "104.219.250.37",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -715,7 +715,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-04",
+    "name": "🇭🇰HK-03",
     "type": "vmess",
     "server": "euu1yAlfmcqvLJEx.v.3dns.vip",
     "port": 443,
@@ -741,7 +741,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-17",
+    "name": "🇺🇸US-18",
     "type": "vless",
     "server": "45.195.137.219",
     "port": 8443,
@@ -767,7 +767,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-18",
+    "name": "🇺🇸US-19",
     "type": "ss",
     "server": "154.38.176.7",
     "port": 80,
@@ -793,11 +793,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-19",
+    "name": "🇺🇸US-20",
     "type": "vless",
     "server": "yx.cloudflare.182682.xyz",
     "port": 443,
-    "server_ip": "104.18.40.176",
+    "server_ip": "104.18.45.69",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -910,7 +910,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-20",
+    "name": "🇺🇸US-21",
     "type": "vless",
     "server": "104.16.162.89",
     "port": 8080,
@@ -949,7 +949,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-22",
+    "name": "🇺🇸US-23",
     "type": "vmess",
     "server": "157.173.206.47",
     "port": 57449,
@@ -975,7 +975,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-23",
+    "name": "🇺🇸US-24",
     "type": "trojan",
     "server": "146.75.57.120",
     "port": 443,
@@ -988,7 +988,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-24",
+    "name": "🇺🇸US-25",
     "type": "trojan",
     "server": "104.18.152.152",
     "port": 443,
@@ -1001,7 +1001,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-25",
+    "name": "🇺🇸US-26",
     "type": "vless",
     "server": "104.194.145.26",
     "port": 52856,
@@ -1014,7 +1014,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-26",
+    "name": "🇺🇸US-27",
     "type": "ss",
     "server": "156.146.38.169",
     "port": 443,
@@ -1066,7 +1066,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇩🇪DE-07",
+    "name": "🇩🇪DE-08",
     "type": "vless",
     "server": "92.243.74.21",
     "port": 443,
@@ -1092,7 +1092,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-31",
+    "name": "🇺🇸US-32",
     "type": "vless",
     "server": "172.64.150.28",
     "port": 2082,
@@ -1118,11 +1118,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-33",
+    "name": "🇺🇸US-34",
     "type": "vless",
     "server": "bbbnhju.un2026.indevs.in",
     "port": 443,
-    "server_ip": "104.21.31.5",
+    "server_ip": "172.67.174.67",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1144,7 +1144,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-05",
+    "name": "🇭🇰HK-04",
     "type": "vmess",
     "server": "47.243.65.243",
     "port": 443,
@@ -1157,7 +1157,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-34",
+    "name": "🇺🇸US-35",
     "type": "trojan",
     "server": "104.16.174.22",
     "port": 443,
@@ -1170,7 +1170,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-35",
+    "name": "🇺🇸US-36",
     "type": "vless",
     "server": "40.160.14.104",
     "port": 8880,
@@ -1196,7 +1196,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-06",
+    "name": "🇭🇰HK-05",
     "type": "vmess",
     "server": "47.243.194.125",
     "port": 443,
@@ -1222,7 +1222,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-37",
+    "name": "🇺🇸US-38",
     "type": "vless",
     "server": "104.18.32.1",
     "port": 443,
@@ -1274,7 +1274,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-38",
+    "name": "🇺🇸US-39",
     "type": "ss",
     "server": "173.234.29.2",
     "port": 990,
@@ -1287,7 +1287,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-07",
+    "name": "🇭🇰HK-06",
     "type": "hysteria2",
     "server": "45.196.221.231",
     "port": 52891,
@@ -1300,11 +1300,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-39",
+    "name": "🇺🇸US-40",
     "type": "vless",
     "server": "frfx.pafaktalaei.ir",
     "port": 443,
-    "server_ip": "146.75.41.242",
+    "server_ip": "151.101.73.242",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1330,7 +1330,7 @@
     "type": "trojan",
     "server": "zephyr-tw2.bpca2026.top",
     "port": 443,
-    "server_ip": "114.26.234.247",
+    "server_ip": "1.165.28.130",
     "country": "TW",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1378,7 +1378,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-41",
+    "name": "🇺🇸US-42",
     "type": "vless",
     "server": "167.82.101.251",
     "port": 443,
@@ -1417,7 +1417,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-43",
+    "name": "🇺🇸US-44",
     "type": "trojan",
     "server": "www.ignitelimit.com",
     "port": 443,
@@ -1443,7 +1443,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-44",
+    "name": "🇺🇸US-45",
     "type": "vless",
     "server": "support.zoom.us",
     "port": 443,
@@ -1482,7 +1482,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-45",
+    "name": "🇺🇸US-46",
     "type": "vless",
     "server": "104.24.9.6",
     "port": 443,
@@ -1534,7 +1534,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-46",
+    "name": "🇺🇸US-47",
     "type": "hysteria2",
     "server": "starlink-ft.251313.xyz",
     "port": 443,
@@ -1547,7 +1547,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-47",
+    "name": "🇺🇸US-48",
     "type": "vless",
     "server": "cf.090227.xyz",
     "port": 443,
@@ -1560,7 +1560,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-48",
+    "name": "🇺🇸US-49",
     "type": "vless",
     "server": "154.193.55.183",
     "port": 443,
@@ -1586,7 +1586,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇩🇪DE-08",
+    "name": "🇩🇪DE-09",
     "type": "vless",
     "server": "g.ferdolans.loc.cc",
     "port": 80,
@@ -1625,7 +1625,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-49",
+    "name": "🇺🇸US-50",
     "type": "trojan",
     "server": "64.94.95.118",
     "port": 57142,
@@ -1664,7 +1664,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-50",
+    "name": "🇺🇸US-51",
     "type": "ss",
     "server": "147.135.78.88",
     "port": 11201,
@@ -1677,7 +1677,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-51",
+    "name": "🇺🇸US-52",
     "type": "hysteria2",
     "server": "108.181.9.242",
     "port": 51768,
@@ -1690,11 +1690,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-52",
+    "name": "🇺🇸US-53",
     "type": "vless",
     "server": "cf.130519.xyz",
     "port": 443,
-    "server_ip": "104.21.94.161",
+    "server_ip": "172.67.138.17",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1729,7 +1729,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-53",
+    "name": "🇺🇸US-54",
     "type": "hysteria2",
     "server": "108.181.17.92",
     "port": 51993,
@@ -1742,11 +1742,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-55",
+    "name": "🇺🇸US-56",
     "type": "vless",
     "server": "cloudflare-ip.mofashi.ltd",
     "port": 443,
-    "server_ip": "172.67.221.62",
+    "server_ip": "104.21.24.249",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1807,7 +1807,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-56",
+    "name": "🇺🇸US-57",
     "type": "ss",
     "server": "154.53.63.32",
     "port": 443,
@@ -1846,7 +1846,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇩🇪DE-09",
+    "name": "🇩🇪DE-10",
     "type": "vless",
     "server": "109.120.176.37",
     "port": 443,
@@ -1859,7 +1859,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-57",
+    "name": "🇺🇸US-58",
     "type": "ss",
     "server": "154.12.242.150",
     "port": 443,
@@ -1872,7 +1872,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇩🇪DE-10",
+    "name": "🇩🇪DE-11",
     "type": "hysteria2",
     "server": "177.3.221.167",
     "port": 443,
@@ -1885,7 +1885,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-11",
+    "name": "🇭🇰HK-10",
     "type": "vmess",
     "server": "qtkdr8jxe3wefxjm.v.3dns.vip",
     "port": 443,
@@ -1898,11 +1898,11 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-58",
+    "name": "🇺🇸US-59",
     "type": "vless",
     "server": "cf.877774.xyz",
     "port": 443,
-    "server_ip": "104.18.41.190",
+    "server_ip": "172.64.146.66",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1924,7 +1924,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-59",
+    "name": "🇺🇸US-60",
     "type": "ss",
     "server": "217.77.3.68",
     "port": 28954,
@@ -1950,6 +1950,19 @@
     "has_raw_link": true
   },
   {
+    "name": "🇺🇸US-61",
+    "type": "vless",
+    "server": "store.ubi.com",
+    "port": 443,
+    "server_ip": "172.64.147.104",
+    "country": "US",
+    "delay_ms": 1,
+    "speed_kbps": 0,
+    "proto_score": null,
+    "source": "Barabama-merged",
+    "has_raw_link": true
+  },
+  {
     "name": "🇯🇵JP-06",
     "type": "vless",
     "server": "2.27.27.64",
@@ -1963,7 +1976,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-61",
+    "name": "🇺🇸US-62",
     "type": "ss",
     "server": "92.38.149.110",
     "port": 31348,
@@ -2045,7 +2058,7 @@
     "type": "vmess",
     "server": "cindy52.ceoiii.com",
     "port": 36803,
-    "server_ip": "20.214.193.13",
+    "server_ip": "20.249.140.117",
     "country": "KR",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -2054,7 +2067,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-62",
+    "name": "🇺🇸US-63",
     "type": "vless",
     "server": "94.124.119.187",
     "port": 16565,
@@ -2080,7 +2093,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-63",
+    "name": "🇺🇸US-64",
     "type": "vless",
     "server": "104.160.44.254",
     "port": 443,
@@ -2097,7 +2110,7 @@
     "type": "vmess",
     "server": "cindy50.ceoiii.com",
     "port": 36801,
-    "server_ip": "139.162.18.20",
+    "server_ip": "139.162.18.32",
     "country": "SG",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -2119,7 +2132,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-64",
+    "name": "🇺🇸US-65",
     "type": "ss",
     "server": "94.72.127.58",
     "port": 80,
@@ -2132,7 +2145,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-65",
+    "name": "🇺🇸US-66",
     "type": "vless",
     "server": "107.172.214.195",
     "port": 443,
@@ -2145,7 +2158,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-66",
+    "name": "🇺🇸US-67",
     "type": "vless",
     "server": "www.true.th",
     "port": 80,
@@ -2171,7 +2184,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-67",
+    "name": "🇺🇸US-68",
     "type": "vmess",
     "server": "209.54.104.219",
     "port": 43966,
@@ -2210,7 +2223,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-68",
+    "name": "🇺🇸US-69",
     "type": "vless",
     "server": "199.232.78.159",
     "port": 443,
@@ -2223,7 +2236,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇩🇪DE-11",
+    "name": "🇩🇪DE-12",
     "type": "vless",
     "server": "185.136.12.190",
     "port": 443,
@@ -2262,7 +2275,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇩🇪DE-12",
+    "name": "🇩🇪DE-13",
     "type": "vless",
     "server": "217.60.193.1",
     "port": 443,
@@ -2275,7 +2288,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-13",
+    "name": "🇭🇰HK-12",
     "type": "vless",
     "server": "47.82.120.47",
     "port": 43630,
@@ -2301,7 +2314,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-69",
+    "name": "🇺🇸US-70",
     "type": "vless",
     "server": "3.170.185.91",
     "port": 80,
@@ -2327,7 +2340,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-70",
+    "name": "🇺🇸US-71",
     "type": "vmess",
     "server": "165.140.216.141",
     "port": 443,
@@ -2340,7 +2353,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-71",
+    "name": "🇺🇸US-72",
     "type": "vless",
     "server": "104.17.121.110",
     "port": 8880,
@@ -2392,7 +2405,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-72",
+    "name": "🇺🇸US-73",
     "type": "vless",
     "server": "104.21.88.174",
     "port": 2052,
@@ -2431,7 +2444,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇭🇰HK-15",
+    "name": "🇭🇰HK-14",
     "type": "vless",
     "server": "152.175.6.229",
     "port": 31884,
@@ -2457,7 +2470,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-74",
+    "name": "🇺🇸US-75",
     "type": "ss",
     "server": "154.53.57.143",
     "port": 80,
@@ -2470,7 +2483,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-76",
+    "name": "🇺🇸US-77",
     "type": "vless",
     "server": "88.218.44.4",
     "port": 8443,
@@ -2522,7 +2535,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-78",
+    "name": "🇺🇸US-79",
     "type": "vless",
     "server": "104.21.27.154",
     "port": 443,
@@ -2548,7 +2561,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-79",
+    "name": "🇺🇸US-80",
     "type": "vless",
     "server": "104.18.12.149",
     "port": 443,
@@ -2585,18 +2598,5 @@
     "proto_score": null,
     "source": "boka233",
     "has_raw_link": true
-  },
-  {
-    "name": "🇮🇷IR-01",
-    "type": "vless",
-    "server": "tunell2027.crackerbinam.org",
-    "port": 48312,
-    "server_ip": "185.211.57.168",
-    "country": "IR",
-    "delay_ms": 1,
-    "speed_kbps": 0,
-    "proto_score": null,
-    "source": "ovmvo",
-    "has_raw_link": false
   }
 ]
