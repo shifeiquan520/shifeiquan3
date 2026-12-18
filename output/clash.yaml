@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-18 00:23:54 UTC
+# updated: 2026-12-18 09:24:21 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -84,16 +84,15 @@ proxies:
   client-fingerprint: firefox
   name: 🇿🇦ZA-01
 - type: vless
-  server: 82.148.230.250
+  server: 47.253.226.114
   port: 443
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: www.apple.com
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   name: 🇺🇸US-02
@@ -165,15 +164,16 @@ proxies:
   client-fingerprint: chrome
   name: 🇯🇵JP-01
 - type: vless
-  server: 47.253.226.114
+  server: 82.148.230.250
   port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: www.cloudflare.com
+  servername: www.apple.com
   reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   name: 🇺🇸US-05
@@ -238,18 +238,23 @@ proxies:
   client-fingerprint: chrome
   name: 🇰🇷KR-01
 - type: vless
-  server: 66.70.179.198
-  port: 2053
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+  server: 172.236.241.130
+  port: 443
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: www.google.com
+  servername: itunes.apple.com
   reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-    short-id: d9706edfd06bbdd1
-  client-fingerprint: firefox
-  name: 🇨🇦CA-01
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+  client-fingerprint: chrome
+  name: 🇺🇸US-07
 - type: vless
   server: 3e043ex.de40.hopnode.icu
   port: 443
@@ -262,7 +267,7 @@ proxies:
     public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
     short-id: 8c69d2534718cd95
   client-fingerprint: chrome
-  name: 🇺🇸US-08
+  name: 🇺🇸US-09
 - name: 🇽🇽XX-04
   type: vmess
   server: lcv8v9l7oyamxxfz.v.3dns.vip
@@ -298,6 +303,20 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   name: 🇸🇬SG-01
+- type: vless
+  server: 186.241.190.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  name: 🇹🇯TJ-01
 - type: vless
   server: 45.82.251.115
   port: 8880
@@ -416,19 +435,12 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   name: 🇸🇬SG-02
-- type: vless
-  server: 67.220.95.205
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- type: ss
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
   udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-  client-fingerprint: random
   name: 🇺🇸US-11
 - type: vless
   server: 153.56.231.190
@@ -489,19 +501,16 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   name: 🇽🇽XX-06
-- type: vless
-  server: 50.3.39.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- type: tuic
+  server: 179.254.94.184
+  port: 8444
+  uuid: c6898f49-359a-4211-b2f2-dad8af91ecf8
+  password: bcbc51ba0a32e30cfd675ebfe9116db2
   udp: true
+  alpn:
+  - h3
   skip-cert-verify: true
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-  client-fingerprint: random
+  sni: www.bing.com
   name: 🇺🇸US-12
 - type: vless
   server: us-tube-01.kolhoz.fuck-rkn.xyz
@@ -570,20 +579,13 @@ proxies:
   alpn:
   - h3
   name: 🇽🇽XX-08
-- type: vless
-  server: 158.173.196.71
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- type: ss
+  server: 13.39.158.181
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  name: 🇲🇩MD-01
+  name: 🇫🇷FR-01
 - type: vless
   server: pqh29v4.globalfymain.com
   port: 8880
@@ -645,12 +647,12 @@ proxies:
   - h3
   name: 🇽🇽XX-12
 - type: ss
-  server: 34.253.233.209
+  server: 15.188.147.219
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-  name: 🇮🇪IE-01
+  name: 🇫🇷FR-02
 - type: vless
   server: 38.180.204.189
   port: 443
@@ -726,12 +728,12 @@ proxies:
   - h3
   name: 🇽🇽XX-13
 - type: ss
-  server: 15.224.211.68
+  server: 13.38.54.58
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-  name: 🇫🇷FR-01
+  name: 🇫🇷FR-03
 - type: vless
   server: yesok42v2.ip4exordir.shop
   port: 8880
@@ -782,7 +784,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: notls.lukongtou.eu.org
-  name: 🇫🇷FR-02
+  name: 🇫🇷FR-04
 - type: vless
   server: 45.195.137.219
   port: 8443
@@ -812,12 +814,12 @@ proxies:
   client-fingerprint: chrome
   name: 🇺🇸US-22
 - type: ss
-  server: 13.39.158.181
+  server: 54.75.68.43
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  name: 🇫🇷FR-03
+  name: 🇮🇪IE-01
 - type: ss
   server: 154.38.176.7
   port: 80
@@ -885,12 +887,12 @@ proxies:
   client-fingerprint: chrome
   name: 🇯🇵JP-03
 - type: ss
-  server: 13.38.46.30
+  server: 3.10.217.198
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-  name: 🇫🇷FR-04
+  name: 🇬🇧GB-02
 - type: vless
   server: vbhj.dddct.us.ci
   port: 443
@@ -906,7 +908,7 @@ proxies:
       Host: vbhj.dddct.us.ci
   name: 🇽🇽XX-16
 - type: vless
-  name: 🇬🇧GB-02
+  name: 🇬🇧GB-03
   server: 144.31.213.229
   port: 443
   uuid: abca037b-bee5-41cc-a888-0668e4c66176
@@ -935,7 +937,7 @@ proxies:
     headers:
       Host: ld.223350.xyz
   client-fingerprint: chrome
-  name: 🇨🇦CA-02
+  name: 🇨🇦CA-01
 - type: vmess
   server: 168.138.43.75
   port: 80
@@ -950,12 +952,12 @@ proxies:
       Host: jp01.a0a.xyz
   name: 🇯🇵JP-04
 - type: ss
-  server: 3.9.165.141
+  server: 54.155.125.202
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  name: 🇬🇧GB-03
+  name: 🇮🇪IE-02
 - type: vmess
   server: mkirt.818185.xyz
   port: 443
@@ -1016,7 +1018,7 @@ proxies:
     headers:
       Host: ld.223350.xyz
   client-fingerprint: chrome
-  name: 🇨🇦CA-03
+  name: 🇨🇦CA-02
 - type: vless
   server: 191.223.39.67
   port: 443
@@ -1032,12 +1034,12 @@ proxies:
   client-fingerprint: chrome
   name: 🇭🇰HK-04
 - type: ss
-  server: 15.188.147.219
+  server: 168.63.59.158
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  cipher: chacha20-ietf-poly1305
+  password: SOCeutou0IxUxO8h
   udp: true
-  name: 🇫🇷FR-05
+  name: 🇮🇪IE-03
 - type: vmess
   server: 157.173.206.47
   port: 57449
@@ -1101,12 +1103,12 @@ proxies:
   client-fingerprint: edge
   name: 🇳🇱NL-03
 - type: ss
-  server: 51.44.165.46
+  server: 34.242.223.63
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  name: 🇫🇷FR-06
+  name: 🇮🇪IE-04
 - type: ss
   server: 156.146.38.169
   port: 443
@@ -1154,12 +1156,12 @@ proxies:
   client-fingerprint: firefox
   name: 🇭🇰HK-05
 - type: ss
-  server: 54.247.229.87
+  server: 3.250.33.119
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  name: 🇮🇪IE-02
+  name: 🇮🇪IE-05
 - type: vless
   server: 92.243.74.21
   port: 443
@@ -1193,13 +1195,6 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: edge
   name: 🇩🇪DE-08
-- type: ss
-  server: 34.249.141.121
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-  name: 🇮🇪IE-03
 - name: 🇺🇸US-35
   server: 172.64.150.28
   port: 2082
@@ -1227,13 +1222,6 @@ proxies:
     headers:
       Host: twilight-poetry-2bfe.218-699.workers.dev
   name: 🇬🇧GB-04
-- type: ss
-  server: 18.159.62.26
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  name: 🇩🇪DE-09
 - type: vless
   server: bbbnhju.un2026.indevs.in
   port: 443
@@ -1337,7 +1325,7 @@ proxies:
     short-id: 665d61a5
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-  name: 🇩🇪DE-10
+  name: 🇩🇪DE-09
 - type: vless
   server: 162.159.152.4
   port: 443
@@ -1350,22 +1338,7 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
   client-fingerprint: chrome
-  name: 🇨🇦CA-04
-- type: vless
-  server: 104.18.32.1
-  port: 443
-  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: vless.kingdudu.top
-  network: ws
-  ws-opts:
-    path: /vless-cf-ws
-    headers:
-      Host: vless.kingdudu.top
-  client-fingerprint: chrome
-  name: 🇺🇸US-42
+  name: 🇨🇦CA-03
 - name: 🇮🇹IT-01
   server: 202.50.253.72
   port: 19999
@@ -1525,7 +1498,7 @@ proxies:
     path: /
     headers:
       Host: nbhhh.mrcool.kdns.fr
-  name: 🇨🇦CA-05
+  name: 🇨🇦CA-04
 - type: vless
   server: 194.87.227.156
   port: 2096
@@ -1542,7 +1515,7 @@ proxies:
   client-fingerprint: safari
   alpn:
   - http/1.1
-  name: 🇩🇪DE-11
+  name: 🇩🇪DE-10
 - type: vmess
   server: vg.333756.xyz
   port: 443
@@ -1573,20 +1546,6 @@ proxies:
     headers:
       Host: newip.global.ssl.fastly.neT.
   name: 🇺🇸US-46
-- type: vless
-  server: all.tellmethetrue.shop
-  port: 443
-  uuid: e4824193-4f54-453b-d037-88368e85ef0e
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: pqh29v5.carwashipdir.shop
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-  alpn:
-  - h2
-  name: 🇺🇸US-47
 - type: vless
   server: 164.5.225.118
   port: 443
@@ -1624,7 +1583,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
   udp: true
-  name: 🇨🇦CA-06
+  name: 🇨🇦CA-05
 - type: vless
   server: support.zoom.us
   port: 443
@@ -1655,7 +1614,7 @@ proxies:
     path: linkvws
     headers:
       Host: kampong.org
-  name: 🇨🇦CA-07
+  name: 🇨🇦CA-06
 - type: vless
   server: fin1.nfnpx.online
   port: 443
@@ -1713,7 +1672,7 @@ proxies:
     path: linkvws
     headers:
       Host: lammaland.org
-  name: 🇨🇦CA-08
+  name: 🇨🇦CA-07
 - type: vless
   server: 176.108.249.56
   port: 443
@@ -1793,7 +1752,7 @@ proxies:
     path: /ferdolans7
     headers:
       Host: ferdolans7.gcorecdn.com
-  name: 🇩🇪DE-12
+  name: 🇩🇪DE-11
 - type: vless
   name: 🇳🇱NL-06
   server: 84.32.184.218
@@ -1824,7 +1783,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇨🇦CA-09
+  name: 🇨🇦CA-08
 - type: trojan
   server: 64.94.95.118
   port: 57142
@@ -1847,7 +1806,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇨🇦CA-10
+  name: 🇨🇦CA-09
 - type: vless
   server: 45.192.2.51
   port: 443
@@ -1918,7 +1877,7 @@ proxies:
     path: /linkvws
     headers:
       Host: baradiha.com
-  name: 🇨🇦CA-11
+  name: 🇨🇦CA-10
 - type: hysteria2
   server: 108.181.17.92
   port: 51993
@@ -1976,7 +1935,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇨🇦CA-12
+  name: 🇨🇦CA-11
 - type: ss
   server: 176.32.35.51
   port: 10910
@@ -2028,7 +1987,7 @@ proxies:
     headers:
       Host: sertraline.adaspoloandco.com
   client-fingerprint: chrome
-  name: 🇩🇪DE-13
+  name: 🇩🇪DE-12
 - type: ss
   server: 154.12.242.150
   port: 443
@@ -2042,7 +2001,7 @@ proxies:
   password: 26a4d668-904e-4fe9-874c-66860c593549
   skip-cert-verify: true
   sni: de-reserv.alderfield.apruxdomain.xyz
-  name: 🇩🇪DE-14
+  name: 🇩🇪DE-13
 - name: 🇭🇰HK-12
   type: vmess
   server: qtkdr8jxe3wefxjm.v.3dns.vip
@@ -2181,7 +2140,7 @@ proxies:
   network: ws
   ws-opts:
     path: /IOebhLMhl1CTbFHbL95myfRX2
-  name: 🇨🇦CA-13
+  name: 🇨🇦CA-12
 - type: vless
   server: 188.190.23.120
   port: 443
@@ -2379,14 +2338,14 @@ proxies:
   client-fingerprint: firefox
   alpn:
   - h2
-  name: 🇩🇪DE-15
+  name: 🇩🇪DE-14
 - type: ss
   server: 148.113.139.160
   port: 46534
   cipher: chacha20-ietf-poly1305
   password: 7a106afc33eaa261
   udp: true
-  name: 🇨🇦CA-14
+  name: 🇨🇦CA-13
 - type: vless
   server: 43.163.112.174
   port: 443
@@ -2410,7 +2369,7 @@ proxies:
   tls: true
   servername: ddc-akn.astralweb.tech
   client-fingerprint: firefox
-  name: 🇩🇪DE-16
+  name: 🇩🇪DE-15
 - type: vless
   server: 47.82.120.47
   port: 43630
@@ -2519,6 +2478,41 @@ proxies:
   network: tcp
   encryption: none
   servername: s12.bsh-net.ru
+- type: vless
+  server: 104.21.88.174
+  port: 2052
+  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
+  udp: true
+  skip-cert-verify: true
+  servername: nexo.xelviro.ir
+  network: ws
+  ws-opts:
+    path: /wss
+    v2ray-http-upgrade: true
+    headers:
+      Host: nexo.xelviro.ir
+  name: 🇺🇸US-77
+- type: vless
+  server: 138.124.181.52
+  port: 13868
+  uuid: 06d44c57-8e1a-41f4-b9c4-65d35869e078
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: www.ea.com
+  reality-opts:
+    public-key: W24D31y_1ZaASX1bq3d85DQaQd_3NcJQCvg1wmCn-Uo
+    short-id: e852dc
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  name: 🇪🇸ES-03
+- type: ss
+  server: 149.102.132.180
+  port: 443
+  cipher: aes-256-gcm
+  password: ZTiO11KwZG3S7aET
+  udp: true
+  name: 🇬🇧GB-13
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2542,11 +2536,12 @@ proxy-groups:
   - 🇽🇽XX-03
   - 🇩🇪DE-02
   - 🇰🇷KR-01
-  - 🇨🇦CA-01
-  - 🇺🇸US-08
+  - 🇺🇸US-07
+  - 🇺🇸US-09
   - 🇽🇽XX-04
   - 🇽🇽XX-05
   - 🇸🇬SG-01
+  - 🇹🇯TJ-01
   - 🇨🇾CY-01
   - 🇸🇪SE-01
   - 🇷🇺RU-02
@@ -2564,63 +2559,61 @@ proxy-groups:
   - 🇺🇸US-14
   - 🇽🇽XX-07
   - 🇽🇽XX-08
-  - 🇲🇩MD-01
+  - 🇫🇷FR-01
   - 🇽🇽XX-09
   - 🇳🇬NG-01
   - 🇺🇸US-15
   - 🇽🇽XX-11
   - 🇽🇽XX-12
-  - 🇮🇪IE-01
+  - 🇫🇷FR-02
   - 🇺🇸US-16
   - 🇩🇪DE-05
   - 🇺🇸US-17
   - 🇺🇸US-18
   - 🇺🇸US-19
   - 🇽🇽XX-13
-  - 🇫🇷FR-01
+  - 🇫🇷FR-03
   - 🇺🇸US-20
   - 🇷🇺RU-03
   - 🇭🇰HK-03
-  - 🇫🇷FR-02
+  - 🇫🇷FR-04
   - 🇺🇸US-21
   - 🇺🇸US-22
-  - 🇫🇷FR-03
+  - 🇮🇪IE-01
   - 🇺🇸US-23
   - 🇦🇺AU-01
   - 🇺🇸US-24
   - 🇽🇽XX-15
   - 🇯🇵JP-03
-  - 🇫🇷FR-04
-  - 🇽🇽XX-16
   - 🇬🇧GB-02
-  - 🇨🇦CA-02
-  - 🇯🇵JP-04
+  - 🇽🇽XX-16
   - 🇬🇧GB-03
+  - 🇨🇦CA-01
+  - 🇯🇵JP-04
+  - 🇮🇪IE-02
   - 🇽🇽XX-17
   - 🇱🇹LT-01
   - 🇺🇸US-25
-  - 🇨🇦CA-03
+  - 🇨🇦CA-02
   - 🇭🇰HK-04
-  - 🇫🇷FR-05
+  - 🇮🇪IE-03
   - 🇺🇸US-27
   - 🇳🇱NL-02
   - 🇺🇸US-28
   - 🇺🇸US-29
   - 🇳🇱NL-03
-  - 🇫🇷FR-06
+  - 🇮🇪IE-04
   - 🇺🇸US-30
   - 🇷🇺RU-04
   - 🇷🇺RU-05
   - 🇽🇽XX-18
   - 🇭🇰HK-05
-  - 🇮🇪IE-02
+  - 🇮🇪IE-05
   - 🇩🇪DE-07
   - 🇳🇱NL-04
   - 🇩🇪DE-08
-  - 🇮🇪IE-03
   - 🇺🇸US-35
   - 🇬🇧GB-04
-  - 🇩🇪DE-09
   - 🇺🇸US-38
   - 🇦🇺AU-02
   - 🇭🇰HK-06
@@ -2629,9 +2622,8 @@ proxy-groups:
   - 🇺🇸US-40
   - 🇷🇺RU-07
   - 🇭🇰HK-07
-  - 🇩🇪DE-10
-  - 🇨🇦CA-04
-  - 🇺🇸US-42
+  - 🇩🇪DE-09
+  - 🇨🇦CA-03
   - 🇮🇹IT-01
   - 🇳🇱NL-05
   - 🇯🇵JP-05
@@ -2642,49 +2634,48 @@ proxy-groups:
   - 🇦🇲AM-01
   - 🇹🇼TW-01
   - 🇦🇪AE-01
-  - 🇨🇦CA-05
-  - 🇩🇪DE-11
+  - 🇨🇦CA-04
+  - 🇩🇪DE-10
   - 🇽🇽XX-20
   - 🇺🇸US-46
-  - 🇺🇸US-47
   - 🇫🇮FI-01
   - 🇯🇵JP-07
   - 🇺🇸US-48
-  - 🇨🇦CA-06
+  - 🇨🇦CA-05
   - 🇺🇸US-49
-  - 🇨🇦CA-07
+  - 🇨🇦CA-06
   - 🇫🇮FI-03
   - 🇺🇸US-50
   - 🇷🇺RU-08
-  - 🇨🇦CA-08
+  - 🇨🇦CA-07
   - 🇷🇺RU-09
   - 🇺🇸US-51
   - 🇺🇸US-52
   - 🇺🇸US-53
   - 🇽🇽XX-21
-  - 🇩🇪DE-12
+  - 🇩🇪DE-11
   - 🇳🇱NL-06
-  - 🇨🇦CA-09
+  - 🇨🇦CA-08
   - 🇺🇸US-54
-  - 🇨🇦CA-10
+  - 🇨🇦CA-09
   - 🇧🇷BR-01
   - 🇺🇸US-55
   - 🇺🇸US-56
   - 🇺🇸US-57
   - 🇪🇸ES-01
-  - 🇨🇦CA-11
+  - 🇨🇦CA-10
   - 🇺🇸US-58
   - 🇺🇸US-60
   - 🇲🇽MX-01
   - 🇳🇱NL-07
-  - 🇨🇦CA-12
+  - 🇨🇦CA-11
   - 🇷🇺RU-10
   - 🇺🇸US-61
   - 🇵🇱PL-01
   - 🇫🇮FI-04
-  - 🇩🇪DE-13
+  - 🇩🇪DE-12
   - 🇺🇸US-62
-  - 🇩🇪DE-14
+  - 🇩🇪DE-13
   - 🇭🇰HK-12
   - 🇺🇸US-63
   - 🇷🇺RU-12
@@ -2696,7 +2687,7 @@ proxy-groups:
   - 🇷🇺RU-13
   - 🇹🇭TH-01
   - 🇽🇽XX-22
-  - 🇨🇦CA-13
+  - 🇨🇦CA-12
   - 🇳🇱NL-08
   - 🇰🇷KR-02
   - 🇺🇸US-67
@@ -2712,10 +2703,10 @@ proxy-groups:
   - 🇽🇽XX-24
   - 🇷🇺RU-15
   - 🇺🇸US-73
-  - 🇩🇪DE-15
-  - 🇨🇦CA-14
+  - 🇩🇪DE-14
+  - 🇨🇦CA-13
   - 🇸🇬SG-05
-  - 🇩🇪DE-16
+  - 🇩🇪DE-15
   - 🇭🇰HK-14
   - 🇽🇽XX-26
   - 🇺🇸US-74
@@ -2725,6 +2716,9 @@ proxy-groups:
   - 🇷🇺RU-17
   - 🇬🇧GB-12
   - 🇽🇽XX-28
+  - 🇺🇸US-77
+  - 🇪🇸ES-03
+  - 🇬🇧GB-13
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2748,11 +2742,12 @@ proxy-groups:
   - 🇽🇽XX-03
   - 🇩🇪DE-02
   - 🇰🇷KR-01
-  - 🇨🇦CA-01
-  - 🇺🇸US-08
+  - 🇺🇸US-07
+  - 🇺🇸US-09
   - 🇽🇽XX-04
   - 🇽🇽XX-05
   - 🇸🇬SG-01
+  - 🇹🇯TJ-01
   - 🇨🇾CY-01
   - 🇸🇪SE-01
   - 🇷🇺RU-02
@@ -2770,63 +2765,61 @@ proxy-groups:
   - 🇺🇸US-14
   - 🇽🇽XX-07
   - 🇽🇽XX-08
-  - 🇲🇩MD-01
+  - 🇫🇷FR-01
   - 🇽🇽XX-09
   - 🇳🇬NG-01
   - 🇺🇸US-15
   - 🇽🇽XX-11
   - 🇽🇽XX-12
-  - 🇮🇪IE-01
+  - 🇫🇷FR-02
   - 🇺🇸US-16
   - 🇩🇪DE-05
   - 🇺🇸US-17
   - 🇺🇸US-18
   - 🇺🇸US-19
   - 🇽🇽XX-13
-  - 🇫🇷FR-01
+  - 🇫🇷FR-03
   - 🇺🇸US-20
   - 🇷🇺RU-03
   - 🇭🇰HK-03
-  - 🇫🇷FR-02
+  - 🇫🇷FR-04
   - 🇺🇸US-21
   - 🇺🇸US-22
-  - 🇫🇷FR-03
+  - 🇮🇪IE-01
   - 🇺🇸US-23
   - 🇦🇺AU-01
   - 🇺🇸US-24
   - 🇽🇽XX-15
   - 🇯🇵JP-03
-  - 🇫🇷FR-04
-  - 🇽🇽XX-16
   - 🇬🇧GB-02
-  - 🇨🇦CA-02
-  - 🇯🇵JP-04
+  - 🇽🇽XX-16
   - 🇬🇧GB-03
+  - 🇨🇦CA-01
+  - 🇯🇵JP-04
+  - 🇮🇪IE-02
   - 🇽🇽XX-17
   - 🇱🇹LT-01
   - 🇺🇸US-25
-  - 🇨🇦CA-03
+  - 🇨🇦CA-02
   - 🇭🇰HK-04
-  - 🇫🇷FR-05
+  - 🇮🇪IE-03
   - 🇺🇸US-27
   - 🇳🇱NL-02
   - 🇺🇸US-28
   - 🇺🇸US-29
   - 🇳🇱NL-03
-  - 🇫🇷FR-06
+  - 🇮🇪IE-04
   - 🇺🇸US-30
   - 🇷🇺RU-04
   - 🇷🇺RU-05
   - 🇽🇽XX-18
   - 🇭🇰HK-05
-  - 🇮🇪IE-02
+  - 🇮🇪IE-05
   - 🇩🇪DE-07
   - 🇳🇱NL-04
   - 🇩🇪DE-08
-  - 🇮🇪IE-03
   - 🇺🇸US-35
   - 🇬🇧GB-04
-  - 🇩🇪DE-09
   - 🇺🇸US-38
   - 🇦🇺AU-02
   - 🇭🇰HK-06
@@ -2835,9 +2828,8 @@ proxy-groups:
   - 🇺🇸US-40
   - 🇷🇺RU-07
   - 🇭🇰HK-07
-  - 🇩🇪DE-10
-  - 🇨🇦CA-04
-  - 🇺🇸US-42
+  - 🇩🇪DE-09
+  - 🇨🇦CA-03
   - 🇮🇹IT-01
   - 🇳🇱NL-05
   - 🇯🇵JP-05
@@ -2848,49 +2840,48 @@ proxy-groups:
   - 🇦🇲AM-01
   - 🇹🇼TW-01
   - 🇦🇪AE-01
-  - 🇨🇦CA-05
-  - 🇩🇪DE-11
+  - 🇨🇦CA-04
+  - 🇩🇪DE-10
   - 🇽🇽XX-20
   - 🇺🇸US-46
-  - 🇺🇸US-47
   - 🇫🇮FI-01
   - 🇯🇵JP-07
   - 🇺🇸US-48
-  - 🇨🇦CA-06
+  - 🇨🇦CA-05
   - 🇺🇸US-49
-  - 🇨🇦CA-07
+  - 🇨🇦CA-06
   - 🇫🇮FI-03
   - 🇺🇸US-50
   - 🇷🇺RU-08
-  - 🇨🇦CA-08
+  - 🇨🇦CA-07
   - 🇷🇺RU-09
   - 🇺🇸US-51
   - 🇺🇸US-52
   - 🇺🇸US-53
   - 🇽🇽XX-21
-  - 🇩🇪DE-12
+  - 🇩🇪DE-11
   - 🇳🇱NL-06
-  - 🇨🇦CA-09
+  - 🇨🇦CA-08
   - 🇺🇸US-54
-  - 🇨🇦CA-10
+  - 🇨🇦CA-09
   - 🇧🇷BR-01
   - 🇺🇸US-55
   - 🇺🇸US-56
   - 🇺🇸US-57
   - 🇪🇸ES-01
-  - 🇨🇦CA-11
+  - 🇨🇦CA-10
   - 🇺🇸US-58
   - 🇺🇸US-60
   - 🇲🇽MX-01
   - 🇳🇱NL-07
-  - 🇨🇦CA-12
+  - 🇨🇦CA-11
   - 🇷🇺RU-10
   - 🇺🇸US-61
   - 🇵🇱PL-01
   - 🇫🇮FI-04
-  - 🇩🇪DE-13
+  - 🇩🇪DE-12
   - 🇺🇸US-62
-  - 🇩🇪DE-14
+  - 🇩🇪DE-13
   - 🇭🇰HK-12
   - 🇺🇸US-63
   - 🇷🇺RU-12
@@ -2902,7 +2893,7 @@ proxy-groups:
   - 🇷🇺RU-13
   - 🇹🇭TH-01
   - 🇽🇽XX-22
-  - 🇨🇦CA-13
+  - 🇨🇦CA-12
   - 🇳🇱NL-08
   - 🇰🇷KR-02
   - 🇺🇸US-67
@@ -2918,10 +2909,10 @@ proxy-groups:
   - 🇽🇽XX-24
   - 🇷🇺RU-15
   - 🇺🇸US-73
-  - 🇩🇪DE-15
-  - 🇨🇦CA-14
+  - 🇩🇪DE-14
+  - 🇨🇦CA-13
   - 🇸🇬SG-05
-  - 🇩🇪DE-16
+  - 🇩🇪DE-15
   - 🇭🇰HK-14
   - 🇽🇽XX-26
   - 🇺🇸US-74
@@ -2931,6 +2922,9 @@ proxy-groups:
   - 🇷🇺RU-17
   - 🇬🇧GB-12
   - 🇽🇽XX-28
+  - 🇺🇸US-77
+  - 🇪🇸ES-03
+  - 🇬🇧GB-13
 - name: 🎬 视频
   type: select
   proxies:
@@ -2948,17 +2942,17 @@ proxy-groups:
   - 🇽🇽XX-03
   - 🇩🇪DE-02
   - 🇰🇷KR-01
-  - 🇨🇦CA-01
-  - 🇺🇸US-08
+  - 🇺🇸US-07
+  - 🇺🇸US-09
   - 🇽🇽XX-05
   - 🇸🇬SG-01
+  - 🇹🇯TJ-01
   - 🇨🇾CY-01
   - 🇸🇪SE-01
   - 🇷🇺RU-02
   - 🇺🇸US-10
   - 🇳🇱NL-01
   - 🇸🇬SG-02
-  - 🇺🇸US-11
   - 🇩🇪DE-04
   - 🇯🇵JP-02
   - 🇽🇽XX-06
@@ -2967,7 +2961,6 @@ proxy-groups:
   - 🇺🇸US-14
   - 🇽🇽XX-07
   - 🇽🇽XX-08
-  - 🇲🇩MD-01
   - 🇽🇽XX-09
   - 🇳🇬NG-01
   - 🇽🇽XX-11
@@ -2978,7 +2971,7 @@ proxy-groups:
   - 🇽🇽XX-13
   - 🇺🇸US-20
   - 🇷🇺RU-03
-  - 🇫🇷FR-02
+  - 🇫🇷FR-04
   - 🇺🇸US-21
   - 🇺🇸US-22
   - 🇦🇺AU-01
@@ -2986,11 +2979,11 @@ proxy-groups:
   - 🇽🇽XX-15
   - 🇯🇵JP-03
   - 🇽🇽XX-16
-  - 🇬🇧GB-02
-  - 🇨🇦CA-02
+  - 🇬🇧GB-03
+  - 🇨🇦CA-01
   - 🇱🇹LT-01
   - 🇺🇸US-25
-  - 🇨🇦CA-03
+  - 🇨🇦CA-02
   - 🇭🇰HK-04
   - 🇳🇱NL-02
   - 🇳🇱NL-03
@@ -3005,9 +2998,8 @@ proxy-groups:
   - 🇹🇷TR-01
   - 🇺🇸US-40
   - 🇷🇺RU-07
-  - 🇩🇪DE-10
-  - 🇨🇦CA-04
-  - 🇺🇸US-42
+  - 🇩🇪DE-09
+  - 🇨🇦CA-03
   - 🇳🇱NL-05
   - 🇯🇵JP-05
   - 🇭🇰HK-08
@@ -3015,10 +3007,9 @@ proxy-groups:
   - 🇯🇵JP-06
   - 🇦🇲AM-01
   - 🇦🇪AE-01
-  - 🇨🇦CA-05
-  - 🇩🇪DE-11
+  - 🇨🇦CA-04
+  - 🇩🇪DE-10
   - 🇺🇸US-46
-  - 🇺🇸US-47
   - 🇫🇮FI-01
   - 🇺🇸US-49
   - 🇫🇮FI-03
@@ -3028,10 +3019,10 @@ proxy-groups:
   - 🇺🇸US-51
   - 🇺🇸US-52
   - 🇺🇸US-53
-  - 🇩🇪DE-12
+  - 🇩🇪DE-11
   - 🇳🇱NL-06
+  - 🇨🇦CA-08
   - 🇨🇦CA-09
-  - 🇨🇦CA-10
   - 🇧🇷BR-01
   - 🇺🇸US-56
   - 🇺🇸US-57
@@ -3039,11 +3030,11 @@ proxy-groups:
   - 🇺🇸US-58
   - 🇺🇸US-60
   - 🇳🇱NL-07
-  - 🇨🇦CA-12
+  - 🇨🇦CA-11
   - 🇵🇱PL-01
   - 🇫🇮FI-04
+  - 🇩🇪DE-12
   - 🇩🇪DE-13
-  - 🇩🇪DE-14
   - 🇺🇸US-63
   - 🇵🇱PL-02
   - 🇺🇸US-65
@@ -3061,15 +3052,17 @@ proxy-groups:
   - 🇽🇽XX-24
   - 🇷🇺RU-15
   - 🇺🇸US-73
-  - 🇩🇪DE-15
+  - 🇩🇪DE-14
   - 🇸🇬SG-05
-  - 🇩🇪DE-16
+  - 🇩🇪DE-15
   - 🇭🇰HK-14
   - 🇺🇸US-74
   - 🇷🇺RU-16
   - 🇺🇸US-76
   - 🇷🇺RU-17
   - 🇽🇽XX-28
+  - 🇺🇸US-77
+  - 🇪🇸ES-03
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3081,7 +3074,8 @@ proxy-groups:
   - 🇺🇸US-03
   - 🇺🇸US-04
   - 🇺🇸US-05
-  - 🇺🇸US-08
+  - 🇺🇸US-07
+  - 🇺🇸US-09
   - 🇺🇸US-10
   - 🇺🇸US-11
   - 🇺🇸US-12
@@ -3106,11 +3100,9 @@ proxy-groups:
   - 🇺🇸US-38
   - 🇺🇸US-39
   - 🇺🇸US-40
-  - 🇺🇸US-42
   - 🇺🇸US-43
   - 🇺🇸US-44
   - 🇺🇸US-46
-  - 🇺🇸US-47
   - 🇺🇸US-48
   - 🇺🇸US-49
   - 🇺🇸US-50
@@ -3139,6 +3131,7 @@ proxy-groups:
   - 🇺🇸US-74
   - 🇺🇸US-75
   - 🇺🇸US-76
+  - 🇺🇸US-77
 - name: 🇽🇽 XX
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3207,7 +3200,6 @@ proxy-groups:
   - 🇩🇪DE-13
   - 🇩🇪DE-14
   - 🇩🇪DE-15
-  - 🇩🇪DE-16
 - name: 🇨🇦 加拿大
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3227,7 +3219,6 @@ proxy-groups:
   - 🇨🇦CA-11
   - 🇨🇦CA-12
   - 🇨🇦CA-13
-  - 🇨🇦CA-14
 - name: 🇭🇰 香港
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3272,18 +3263,6 @@ proxy-groups:
   - 🇳🇱NL-06
   - 🇳🇱NL-07
   - 🇳🇱NL-08
-- name: 🇫🇷 法国
-  type: url-test
-  url: https://www.youtube.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇫🇷FR-01
-  - 🇫🇷FR-02
-  - 🇫🇷FR-03
-  - 🇫🇷FR-04
-  - 🇫🇷FR-05
-  - 🇫🇷FR-06
 - name: 🇬🇧 英国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3295,5 +3274,17 @@ proxy-groups:
   - 🇬🇧GB-03
   - 🇬🇧GB-04
   - 🇬🇧GB-12
+  - 🇬🇧GB-13
+- name: 🇮🇪 爱尔兰
+  type: url-test
+  url: https://www.youtube.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇮🇪IE-01
+  - 🇮🇪IE-02
+  - 🇮🇪IE-03
+  - 🇮🇪IE-04
+  - 🇮🇪IE-05
 rules:
 - MATCH,🚀 节点选择
