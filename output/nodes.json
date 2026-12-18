@@ -628,7 +628,7 @@
     "type": "vless",
     "server": "vde.b.qaz.it.com",
     "port": 9543,
-    "server_ip": "132.243.242.216",
+    "server_ip": "146.103.41.89",
     "country": "DE",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -979,7 +979,7 @@
     "type": "vless",
     "server": "yx.cloudflare.182682.xyz",
     "port": 443,
-    "server_ip": "172.64.154.134",
+    "server_ip": "172.64.145.137",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1265,7 +1265,7 @@
     "type": "vless",
     "server": "bbbnhju.un2026.indevs.in",
     "port": 443,
-    "server_ip": "104.21.31.5",
+    "server_ip": "172.67.174.67",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1499,7 +1499,7 @@
     "type": "trojan",
     "server": "zephyr-tw2.bpca2026.top",
     "port": 443,
-    "server_ip": "1.165.20.196",
+    "server_ip": "1.165.9.27",
     "country": "TW",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1564,7 +1564,7 @@
     "type": "vless",
     "server": "frfx.pafaktalaei.ir",
     "port": 443,
-    "server_ip": "140.248.149.242",
+    "server_ip": "146.75.93.242",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1694,7 +1694,7 @@
     "type": "trojan",
     "server": "www.ignitelimit.com",
     "port": 443,
-    "server_ip": "104.18.22.63",
+    "server_ip": "104.18.23.63",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1759,7 +1759,7 @@
     "type": "hysteria2",
     "server": "starlink-ft.251313.xyz",
     "port": 443,
-    "server_ip": "141.148.156.30",
+    "server_ip": "161.153.77.38",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1772,7 +1772,7 @@
     "type": "vless",
     "server": "support.zoom.us",
     "port": 443,
-    "server_ip": "170.114.45.6",
+    "server_ip": "170.114.46.6",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -1807,12 +1807,12 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-54",
+    "name": "🇽🇽XX-24",
     "type": "vless",
     "server": "g.ferdolans.loc.cc",
     "port": 80,
-    "server_ip": "162.159.252.227",
-    "country": "US",
+    "server_ip": null,
+    "country": "XX",
     "delay_ms": 1,
     "speed_kbps": 0,
     "proto_score": null,
@@ -1833,7 +1833,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-55",
+    "name": "🇺🇸US-54",
     "type": "vless",
     "server": "104.24.9.6",
     "port": 443,
@@ -1846,7 +1846,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-24",
+    "name": "🇽🇽XX-25",
     "type": "ss",
     "server": "leviko-nl4754.shopingggg.ir",
     "port": 8080,
@@ -1859,7 +1859,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-56",
+    "name": "🇺🇸US-55",
     "type": "trojan",
     "server": "64.94.95.118",
     "port": 57142,
@@ -1872,7 +1872,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-57",
+    "name": "🇺🇸US-56",
     "type": "vless",
     "server": "cf.090227.xyz",
     "port": 443,
@@ -1898,7 +1898,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-25",
+    "name": "🇽🇽XX-26",
     "type": "ss",
     "server": "leviko-nl2443.shopingggg.ir",
     "port": 8080,
@@ -1911,7 +1911,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-58",
+    "name": "🇺🇸US-57",
     "type": "ss",
     "server": "147.135.78.88",
     "port": 11201,
@@ -1924,7 +1924,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-59",
+    "name": "🇺🇸US-58",
     "type": "hysteria2",
     "server": "108.181.9.242",
     "port": 51768,
@@ -1963,7 +1963,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-26",
+    "name": "🇽🇽XX-27",
     "type": "ss",
     "server": "leviko-us2123.shopingggg.ir",
     "port": 443,
@@ -1989,7 +1989,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-60",
+    "name": "🇺🇸US-59",
     "type": "hysteria2",
     "server": "108.181.17.92",
     "port": 51993,
@@ -2015,7 +2015,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-27",
+    "name": "🇽🇽XX-28",
     "type": "vless",
     "server": "free-amsterdam-node-1.cloudwidecdn.com",
     "port": 443,
@@ -2054,11 +2054,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-62",
+    "name": "🇺🇸US-61",
     "type": "vless",
     "server": "cf.130519.xyz",
     "port": 443,
-    "server_ip": "172.67.138.17",
+    "server_ip": "104.21.94.161",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -2093,7 +2093,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-63",
+    "name": "🇺🇸US-62",
     "type": "ss",
     "server": "154.53.63.32",
     "port": 443,
@@ -2132,7 +2132,7 @@
     "has_raw_link": false
   },
   {
-    "name": "🇺🇸US-64",
+    "name": "🇺🇸US-63",
     "type": "vless",
     "server": "cloudflare-ip.mofashi.ltd",
     "port": 443,
@@ -2158,7 +2158,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-65",
+    "name": "🇺🇸US-64",
     "type": "ss",
     "server": "154.12.242.150",
     "port": 443,
@@ -2223,7 +2223,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-28",
+    "name": "🇽🇽XX-29",
     "type": "vless",
     "server": "leviko-fi6479.shopingggg.ir",
     "port": 8009,
@@ -2236,7 +2236,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-66",
+    "name": "🇺🇸US-65",
     "type": "ss",
     "server": "217.77.3.68",
     "port": 28954,
@@ -2288,7 +2288,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-29",
+    "name": "🇽🇽XX-30",
     "type": "ss",
     "server": "leviko-ch3523.shopingggg.ir",
     "port": 19999,
@@ -2301,7 +2301,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-67",
+    "name": "🇺🇸US-66",
     "type": "ss",
     "server": "92.38.149.110",
     "port": 31348,
@@ -2327,11 +2327,11 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-68",
+    "name": "🇺🇸US-67",
     "type": "vless",
     "server": "cf.877774.xyz",
     "port": 443,
-    "server_ip": "172.64.146.66",
+    "server_ip": "104.18.41.190",
     "country": "US",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -2340,7 +2340,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-30",
+    "name": "🇽🇽XX-31",
     "type": "vless",
     "server": "fn.fifapes.monster",
     "port": 2090,
@@ -2392,7 +2392,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-69",
+    "name": "🇺🇸US-68",
     "type": "vless",
     "server": "store.ubi.com",
     "port": 443,
@@ -2405,7 +2405,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-70",
+    "name": "🇺🇸US-69",
     "type": "vless",
     "server": "94.124.119.187",
     "port": 16565,
@@ -2418,7 +2418,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-31",
+    "name": "🇽🇽XX-32",
     "type": "ss",
     "server": "leviko-us1775.shopingggg.ir",
     "port": 19999,
@@ -2444,7 +2444,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-71",
+    "name": "🇺🇸US-70",
     "type": "vless",
     "server": "104.160.44.254",
     "port": 443,
@@ -2483,7 +2483,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-73",
+    "name": "🇺🇸US-72",
     "type": "ss",
     "server": "94.72.127.58",
     "port": 80,
@@ -2496,7 +2496,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-74",
+    "name": "🇺🇸US-73",
     "type": "vless",
     "server": "107.172.214.195",
     "port": 443,
@@ -2513,7 +2513,7 @@
     "type": "vmess",
     "server": "cindy52.ceoiii.com",
     "port": 36803,
-    "server_ip": "4.217.131.65",
+    "server_ip": "20.214.78.235",
     "country": "KR",
     "delay_ms": 1,
     "speed_kbps": 0,
@@ -2535,7 +2535,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-75",
+    "name": "🇺🇸US-74",
     "type": "vmess",
     "server": "192.204.51.69",
     "port": 50088,
@@ -2548,7 +2548,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇺🇸US-76",
+    "name": "🇺🇸US-75",
     "type": "vmess",
     "server": "209.54.104.219",
     "port": 43966,
@@ -2561,7 +2561,7 @@
     "has_raw_link": true
   },
   {
-    "name": "🇽🇽XX-33",
+    "name": "🇽🇽XX-34",
     "type": "vless",
     "server": "swedenafteraventura.space",
     "port": 443,
@@ -2591,7 +2591,7 @@
     "type": "vmess",
     "server": "cindy50.ceoiii.com",
     "port": 36801,
-    "server_ip": "139.162.18.173",
+    "server_ip": "139.162.18.135",
     "country": "SG",
     "delay_ms": 1,
     "speed_kbps": 0,
