@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-19 16:55:24 UTC
+# updated: 2026-12-19 21:09:52 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -1322,20 +1322,6 @@ proxies:
       Host: vp8.1145678.xyz
   client-fingerprint: chrome
   name: 🇨🇦CA-12
-- type: vless
-  server: all.tellmethetrue.shop
-  port: 443
-  uuid: e4824193-4f54-453b-d037-88368e85ef0e
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: pqh29v5.carwashipdir.shop
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-  alpn:
-  - h2
-  name: 🇺🇸US-33
 - type: trojan
   server: zephyr-tw2.bpca2026.top
   port: 443
@@ -2490,6 +2476,14 @@ proxies:
     headers:
       Host: www.ignitelimit.com
   name: 🇮🇷IR-02
+- type: vmess
+  server: 94.232.247.165
+  port: 45653
+  uuid: 9e91d19a-c73f-4276-adbc-b337c374259c
+  alterId: 0
+  cipher: auto
+  udp: true
+  name: 🇳🇱NL-10
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2600,7 +2594,6 @@ proxy-groups:
   - 🇽🇽XX-20
   - 🇭🇰HK-08
   - 🇨🇦CA-12
-  - 🇺🇸US-33
   - 🇹🇼TW-01
   - 🇯🇵JP-04
   - 🇺🇸US-34
@@ -2696,6 +2689,7 @@ proxy-groups:
   - 🇮🇷IR-01
   - 🇫🇷FR-05
   - 🇮🇷IR-02
+  - 🇳🇱NL-10
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2806,7 +2800,6 @@ proxy-groups:
   - 🇽🇽XX-20
   - 🇭🇰HK-08
   - 🇨🇦CA-12
-  - 🇺🇸US-33
   - 🇹🇼TW-01
   - 🇯🇵JP-04
   - 🇺🇸US-34
@@ -2902,6 +2895,7 @@ proxy-groups:
   - 🇮🇷IR-01
   - 🇫🇷FR-05
   - 🇮🇷IR-02
+  - 🇳🇱NL-10
 - name: 🎬 视频
   type: select
   proxies:
@@ -2976,7 +2970,6 @@ proxy-groups:
   - 🇯🇵JP-03
   - 🇭🇰HK-08
   - 🇨🇦CA-12
-  - 🇺🇸US-33
   - 🇺🇸US-34
   - 🇨🇦CA-14
   - 🇫🇮FI-01
@@ -3072,7 +3065,6 @@ proxy-groups:
   - 🇺🇸US-30
   - 🇺🇸US-31
   - 🇺🇸US-32
-  - 🇺🇸US-33
   - 🇺🇸US-34
   - 🇺🇸US-35
   - 🇺🇸US-36
@@ -3227,6 +3219,7 @@ proxy-groups:
   - 🇳🇱NL-07
   - 🇳🇱NL-08
   - 🇳🇱NL-09
+  - 🇳🇱NL-10
 - name: 🇬🇧 英国
   type: url-test
   url: https://www.youtube.com/generate_204
