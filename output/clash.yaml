@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-20 17:10:55 UTC
+# updated: 2026-12-20 21:26:10 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -711,7 +711,7 @@ proxies:
     short-id: 123abcdf
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇫🇷FR-03
+  name: 🇨🇾CY-04
 - name: 🇭🇰HK-03
   type: vmess
   server: euu1yAlfmcqvLJEx.v.3dns.vip
@@ -1523,20 +1523,6 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   name: 🇩🇪DE-16
-- type: vless
-  server: all.tellmethetrue.shop
-  port: 443
-  uuid: e4824193-4f54-453b-d037-88368e85ef0e
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: pqh29v5.carwashipdir.shop
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-  alpn:
-  - h2
-  name: 🇺🇸US-40
 - type: trojan
   server: zephyr-tw2.bpca2026.top
   port: 443
@@ -2338,21 +2324,6 @@ proxies:
   client-fingerprint: chrome
   name: 🇽🇽XX-28
 - type: vless
-  server: cf.877774.xyz
-  port: 443
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: t1s1.rittbo.kdns.fr
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: t1s1.rittbo.kdns.fr
-  client-fingerprint: chrome
-  name: 🇺🇸US-69
-- type: vless
   server: 213.226.112.19
   port: 443
   uuid: de34642f-21d7-49d2-a8ff-aad30750a929
@@ -2454,7 +2425,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: notls.lukongtou.eu.org
-  name: 🇫🇷FR-04
+  name: 🇫🇷FR-03
 - type: vless
   server: 138.124.181.52
   port: 13868
@@ -2469,6 +2440,26 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   name: 🇪🇸ES-04
+- type: ss
+  server: 149.102.132.180
+  port: 443
+  cipher: aes-256-gcm
+  password: ZTiO11KwZG3S7aET
+  udp: true
+  name: 🇬🇧GB-17
+- type: vless
+  name: 🇭🇰HK-15
+  server: 152.175.6.229
+  port: 31884
+  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  packet-encoding: xudp
+  network: tcp
+  encryption: none
+  servername: hk010.zestapp778.com
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2530,7 +2521,7 @@ proxy-groups:
   - 🇺🇸US-14
   - 🇫🇷FR-02
   - 🇺🇸US-15
-  - 🇫🇷FR-03
+  - 🇨🇾CY-04
   - 🇭🇰HK-03
   - 🇽🇽XX-12
   - 🇺🇸US-16
@@ -2596,7 +2587,6 @@ proxy-groups:
   - 🇽🇽XX-21
   - 🇭🇰HK-07
   - 🇩🇪DE-16
-  - 🇺🇸US-40
   - 🇹🇼TW-01
   - 🇯🇵JP-04
   - 🇨🇦CA-05
@@ -2665,7 +2655,6 @@ proxy-groups:
   - 🇷🇺RU-16
   - 🇽🇽XX-27
   - 🇽🇽XX-28
-  - 🇺🇸US-69
   - 🇷🇺RU-17
   - 🇺🇸US-70
   - 🇸🇬SG-02
@@ -2673,8 +2662,10 @@ proxy-groups:
   - 🇷🇺RU-18
   - 🇬🇧GB-16
   - 🇽🇽XX-30
-  - 🇫🇷FR-04
+  - 🇫🇷FR-03
   - 🇪🇸ES-04
+  - 🇬🇧GB-17
+  - 🇭🇰HK-15
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2736,7 +2727,7 @@ proxy-groups:
   - 🇺🇸US-14
   - 🇫🇷FR-02
   - 🇺🇸US-15
-  - 🇫🇷FR-03
+  - 🇨🇾CY-04
   - 🇭🇰HK-03
   - 🇽🇽XX-12
   - 🇺🇸US-16
@@ -2802,7 +2793,6 @@ proxy-groups:
   - 🇽🇽XX-21
   - 🇭🇰HK-07
   - 🇩🇪DE-16
-  - 🇺🇸US-40
   - 🇹🇼TW-01
   - 🇯🇵JP-04
   - 🇨🇦CA-05
@@ -2871,7 +2861,6 @@ proxy-groups:
   - 🇷🇺RU-16
   - 🇽🇽XX-27
   - 🇽🇽XX-28
-  - 🇺🇸US-69
   - 🇷🇺RU-17
   - 🇺🇸US-70
   - 🇸🇬SG-02
@@ -2879,8 +2868,10 @@ proxy-groups:
   - 🇷🇺RU-18
   - 🇬🇧GB-16
   - 🇽🇽XX-30
-  - 🇫🇷FR-04
+  - 🇫🇷FR-03
   - 🇪🇸ES-04
+  - 🇬🇧GB-17
+  - 🇭🇰HK-15
 - name: 🎬 视频
   type: select
   proxies:
@@ -2920,7 +2911,7 @@ proxy-groups:
   - 🇺🇸US-12
   - 🇽🇽XX-11
   - 🇺🇸US-15
-  - 🇫🇷FR-03
+  - 🇨🇾CY-04
   - 🇽🇽XX-12
   - 🇺🇸US-16
   - 🇹🇷TR-01
@@ -2962,7 +2953,6 @@ proxy-groups:
   - 🇩🇪DE-15
   - 🇭🇰HK-07
   - 🇩🇪DE-16
-  - 🇺🇸US-40
   - 🇫🇮FI-01
   - 🇷🇺RU-08
   - 🇺🇸US-44
@@ -3006,14 +2996,14 @@ proxy-groups:
   - 🇩🇪DE-19
   - 🇷🇺RU-16
   - 🇽🇽XX-28
-  - 🇺🇸US-69
   - 🇷🇺RU-17
   - 🇸🇬SG-02
   - 🇺🇸US-71
   - 🇷🇺RU-18
   - 🇽🇽XX-30
-  - 🇫🇷FR-04
+  - 🇫🇷FR-03
   - 🇪🇸ES-04
+  - 🇭🇰HK-15
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3052,7 +3042,6 @@ proxy-groups:
   - 🇺🇸US-35
   - 🇺🇸US-37
   - 🇺🇸US-38
-  - 🇺🇸US-40
   - 🇺🇸US-43
   - 🇺🇸US-44
   - 🇺🇸US-46
@@ -3077,7 +3066,6 @@ proxy-groups:
   - 🇺🇸US-66
   - 🇺🇸US-67
   - 🇺🇸US-68
-  - 🇺🇸US-69
   - 🇺🇸US-70
   - 🇺🇸US-71
 - name: 🇽🇽 XX
@@ -3190,21 +3178,7 @@ proxy-groups:
   - 🇬🇧GB-07
   - 🇬🇧GB-09
   - 🇬🇧GB-16
-- name: 🇳🇱 荷兰
-  type: url-test
-  url: https://www.youtube.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇳🇱NL-01
-  - 🇳🇱NL-02
-  - 🇳🇱NL-03
-  - 🇳🇱NL-04
-  - 🇳🇱NL-05
-  - 🇳🇱NL-06
-  - 🇳🇱NL-07
-  - 🇳🇱NL-08
-  - 🇳🇱NL-09
+  - 🇬🇧GB-17
 - name: 🇭🇰 香港
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3220,16 +3194,22 @@ proxy-groups:
   - 🇭🇰HK-07
   - 🇭🇰HK-11
   - 🇭🇰HK-13
-- name: 🇫🇷 法国
+  - 🇭🇰HK-15
+- name: 🇳🇱 荷兰
   type: url-test
   url: https://www.youtube.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇫🇷FR-01
-  - 🇫🇷FR-02
-  - 🇫🇷FR-03
-  - 🇫🇷FR-04
+  - 🇳🇱NL-01
+  - 🇳🇱NL-02
+  - 🇳🇱NL-03
+  - 🇳🇱NL-04
+  - 🇳🇱NL-05
+  - 🇳🇱NL-06
+  - 🇳🇱NL-07
+  - 🇳🇱NL-08
+  - 🇳🇱NL-09
 - name: 🇯🇵 日本
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3240,5 +3220,14 @@ proxy-groups:
   - 🇯🇵JP-02
   - 🇯🇵JP-03
   - 🇯🇵JP-04
+- name: 🇵🇱 波兰
+  type: url-test
+  url: https://www.youtube.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇵🇱PL-01
+  - 🇵🇱PL-02
+  - 🇵🇱PL-03
 rules:
 - MATCH,🚀 节点选择
