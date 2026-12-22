@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-22 16:38:43 UTC
+# updated: 2026-12-22 22:56:53 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -657,7 +657,7 @@ proxies:
     short-id: 123abcdf
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇫🇷FR-01
+  name: 🇩🇪DE-07
 - name: 🇭🇰HK-03
   type: vmess
   server: euu1yAlfmcqvLJEx.v.3dns.vip
@@ -781,7 +781,7 @@ proxies:
   password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   skip-cert-verify: false
   sni: de2.substituteme.space
-  name: 🇩🇪DE-07
+  name: 🇩🇪DE-08
 - type: vless
   name: 🇬🇧GB-02
   server: 144.31.213.229
@@ -1141,7 +1141,7 @@ proxies:
     public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
   flow: xtls-rprx-vision
   client-fingerprint: edge
-  name: 🇩🇪DE-10
+  name: 🇩🇪DE-11
 - name: 🇭🇰HK-04
   type: vmess
   server: 47.243.65.243
@@ -1163,7 +1163,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   servername: tgju.org
-  name: 🇩🇪DE-11
+  name: 🇩🇪DE-12
 - type: vless
   server: 40.160.14.104
   port: 8880
@@ -1523,7 +1523,7 @@ proxies:
     path: /
     headers:
       Host: london1.herfeishoo20.com
-  name: 🇩🇪DE-12
+  name: 🇩🇪DE-13
 - type: vmess
   server: 15.235.85.156
   port: 443
@@ -2144,7 +2144,7 @@ proxies:
     headers:
       Host: sertraline.adaspoloandco.com
   client-fingerprint: chrome
-  name: 🇩🇪DE-13
+  name: 🇩🇪DE-14
 - type: vless
   server: 94.124.119.187
   port: 16565
@@ -2171,7 +2171,7 @@ proxies:
     public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇩🇪DE-14
+  name: 🇩🇪DE-15
 - type: vmess
   server: 51.79.102.253
   port: 80
@@ -2189,7 +2189,7 @@ proxies:
   password: 26a4d668-904e-4fe9-874c-66860c593549
   skip-cert-verify: true
   sni: de-reserv.alderfield.apruxdomain.xyz
-  name: 🇩🇪DE-15
+  name: 🇩🇪DE-16
 - type: vless
   server: cf.877774.xyz
   port: 443
@@ -2314,7 +2314,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: notls.lukongtou.eu.org
-  name: 🇫🇷FR-02
+  name: 🇫🇷FR-01
 - type: vless
   server: 185.136.12.190
   port: 443
@@ -2326,7 +2326,7 @@ proxies:
   client-fingerprint: firefox
   alpn:
   - h2
-  name: 🇩🇪DE-16
+  name: 🇩🇪DE-17
 - type: vless
   server: 83.243.86.189
   port: 443
@@ -2339,7 +2339,7 @@ proxies:
     public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
     short-id: 3d6eb45b18abfd6a
   client-fingerprint: chrome
-  name: 🇩🇪DE-17
+  name: 🇩🇪DE-18
 - type: vmess
   server: 209.54.104.219
   port: 43966
@@ -2550,7 +2550,7 @@ proxy-groups:
   - 🇺🇸US-14
   - 🇩🇪DE-06
   - 🇺🇸US-15
-  - 🇫🇷FR-01
+  - 🇩🇪DE-07
   - 🇭🇰HK-03
   - 🇽🇽XX-15
   - 🇺🇸US-16
@@ -2561,7 +2561,7 @@ proxy-groups:
   - 🇽🇽XX-17
   - 🇹🇭TH-01
   - 🇽🇽XX-18
-  - 🇩🇪DE-07
+  - 🇩🇪DE-08
   - 🇬🇧GB-02
   - 🇺🇸US-19
   - 🇽🇽XX-19
@@ -2589,9 +2589,9 @@ proxy-groups:
   - 🇬🇧GB-03
   - 🇳🇱NL-06
   - 🇺🇸US-32
-  - 🇩🇪DE-10
-  - 🇭🇰HK-04
   - 🇩🇪DE-11
+  - 🇭🇰HK-04
+  - 🇩🇪DE-12
   - 🇺🇸US-34
   - 🇭🇰HK-05
   - 🇽🇽XX-22
@@ -2620,7 +2620,7 @@ proxy-groups:
   - 🇹🇷TR-02
   - 🇨🇦CA-04
   - 🇨🇦CA-05
-  - 🇩🇪DE-12
+  - 🇩🇪DE-13
   - 🇨🇦CA-06
   - 🇫🇮FI-01
   - 🇺🇸US-44
@@ -2671,11 +2671,11 @@ proxy-groups:
   - 🇭🇰HK-12
   - 🇺🇸US-63
   - 🇵🇱PL-03
-  - 🇩🇪DE-13
-  - 🇺🇸US-64
   - 🇩🇪DE-14
-  - 🇨🇦CA-12
+  - 🇺🇸US-64
   - 🇩🇪DE-15
+  - 🇨🇦CA-12
+  - 🇩🇪DE-16
   - 🇺🇸US-65
   - 🇷🇺RU-14
   - 🇲🇽MX-02
@@ -2685,9 +2685,9 @@ proxy-groups:
   - 🇯🇵JP-08
   - 🇺🇸US-67
   - 🇷🇺RU-15
-  - 🇫🇷FR-02
-  - 🇩🇪DE-16
+  - 🇫🇷FR-01
   - 🇩🇪DE-17
+  - 🇩🇪DE-18
   - 🇺🇸US-68
   - 🇳🇱NL-11
   - 🇷🇺RU-16
@@ -2756,7 +2756,7 @@ proxy-groups:
   - 🇺🇸US-14
   - 🇩🇪DE-06
   - 🇺🇸US-15
-  - 🇫🇷FR-01
+  - 🇩🇪DE-07
   - 🇭🇰HK-03
   - 🇽🇽XX-15
   - 🇺🇸US-16
@@ -2767,7 +2767,7 @@ proxy-groups:
   - 🇽🇽XX-17
   - 🇹🇭TH-01
   - 🇽🇽XX-18
-  - 🇩🇪DE-07
+  - 🇩🇪DE-08
   - 🇬🇧GB-02
   - 🇺🇸US-19
   - 🇽🇽XX-19
@@ -2795,9 +2795,9 @@ proxy-groups:
   - 🇬🇧GB-03
   - 🇳🇱NL-06
   - 🇺🇸US-32
-  - 🇩🇪DE-10
-  - 🇭🇰HK-04
   - 🇩🇪DE-11
+  - 🇭🇰HK-04
+  - 🇩🇪DE-12
   - 🇺🇸US-34
   - 🇭🇰HK-05
   - 🇽🇽XX-22
@@ -2826,7 +2826,7 @@ proxy-groups:
   - 🇹🇷TR-02
   - 🇨🇦CA-04
   - 🇨🇦CA-05
-  - 🇩🇪DE-12
+  - 🇩🇪DE-13
   - 🇨🇦CA-06
   - 🇫🇮FI-01
   - 🇺🇸US-44
@@ -2877,11 +2877,11 @@ proxy-groups:
   - 🇭🇰HK-12
   - 🇺🇸US-63
   - 🇵🇱PL-03
-  - 🇩🇪DE-13
-  - 🇺🇸US-64
   - 🇩🇪DE-14
-  - 🇨🇦CA-12
+  - 🇺🇸US-64
   - 🇩🇪DE-15
+  - 🇨🇦CA-12
+  - 🇩🇪DE-16
   - 🇺🇸US-65
   - 🇷🇺RU-14
   - 🇲🇽MX-02
@@ -2891,9 +2891,9 @@ proxy-groups:
   - 🇯🇵JP-08
   - 🇺🇸US-67
   - 🇷🇺RU-15
-  - 🇫🇷FR-02
-  - 🇩🇪DE-16
+  - 🇫🇷FR-01
   - 🇩🇪DE-17
+  - 🇩🇪DE-18
   - 🇺🇸US-68
   - 🇳🇱NL-11
   - 🇷🇺RU-16
@@ -2952,7 +2952,7 @@ proxy-groups:
   - 🇽🇽XX-14
   - 🇩🇪DE-06
   - 🇺🇸US-15
-  - 🇫🇷FR-01
+  - 🇩🇪DE-07
   - 🇽🇽XX-15
   - 🇺🇸US-16
   - 🇺🇸US-17
@@ -2960,7 +2960,7 @@ proxy-groups:
   - 🇯🇵JP-03
   - 🇽🇽XX-17
   - 🇽🇽XX-18
-  - 🇩🇪DE-07
+  - 🇩🇪DE-08
   - 🇬🇧GB-02
   - 🇺🇸US-19
   - 🇦🇺AU-01
@@ -2978,8 +2978,8 @@ proxy-groups:
   - 🇬🇧GB-03
   - 🇳🇱NL-06
   - 🇺🇸US-32
-  - 🇩🇪DE-10
   - 🇩🇪DE-11
+  - 🇩🇪DE-12
   - 🇺🇸US-34
   - 🇽🇽XX-22
   - 🇨🇦CA-03
@@ -2997,7 +2997,7 @@ proxy-groups:
   - 🇺🇸US-43
   - 🇹🇷TR-02
   - 🇨🇦CA-05
-  - 🇩🇪DE-12
+  - 🇩🇪DE-13
   - 🇫🇮FI-01
   - 🇺🇸US-44
   - 🇷🇺RU-09
@@ -3031,10 +3031,10 @@ proxy-groups:
   - 🇽🇽XX-28
   - 🇭🇰HK-12
   - 🇵🇱PL-03
-  - 🇩🇪DE-13
-  - 🇺🇸US-64
   - 🇩🇪DE-14
+  - 🇺🇸US-64
   - 🇩🇪DE-15
+  - 🇩🇪DE-16
   - 🇺🇸US-65
   - 🇷🇺RU-14
   - 🇵🇱PL-04
@@ -3042,9 +3042,9 @@ proxy-groups:
   - 🇸🇪SE-03
   - 🇯🇵JP-08
   - 🇷🇺RU-15
-  - 🇫🇷FR-02
-  - 🇩🇪DE-16
+  - 🇫🇷FR-01
   - 🇩🇪DE-17
+  - 🇩🇪DE-18
   - 🇳🇱NL-11
   - 🇷🇺RU-16
   - 🇹🇭TH-04
@@ -3149,6 +3149,27 @@ proxy-groups:
   - 🇽🇽XX-27
   - 🇽🇽XX-28
   - 🇽🇽XX-31
+- name: 🇩🇪 德国
+  type: url-test
+  url: https://www.youtube.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇩🇪DE-01
+  - 🇩🇪DE-02
+  - 🇩🇪DE-04
+  - 🇩🇪DE-05
+  - 🇩🇪DE-06
+  - 🇩🇪DE-07
+  - 🇩🇪DE-08
+  - 🇩🇪DE-11
+  - 🇩🇪DE-12
+  - 🇩🇪DE-13
+  - 🇩🇪DE-14
+  - 🇩🇪DE-15
+  - 🇩🇪DE-16
+  - 🇩🇪DE-17
+  - 🇩🇪DE-18
 - name: 🇷🇺 俄罗斯
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3170,26 +3191,6 @@ proxy-groups:
   - 🇷🇺RU-15
   - 🇷🇺RU-16
   - 🇷🇺RU-17
-- name: 🇩🇪 德国
-  type: url-test
-  url: https://www.youtube.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇩🇪DE-01
-  - 🇩🇪DE-02
-  - 🇩🇪DE-04
-  - 🇩🇪DE-05
-  - 🇩🇪DE-06
-  - 🇩🇪DE-07
-  - 🇩🇪DE-10
-  - 🇩🇪DE-11
-  - 🇩🇪DE-12
-  - 🇩🇪DE-13
-  - 🇩🇪DE-14
-  - 🇩🇪DE-15
-  - 🇩🇪DE-16
-  - 🇩🇪DE-17
 - name: 🇨🇦 加拿大
   type: url-test
   url: https://www.youtube.com/generate_204
