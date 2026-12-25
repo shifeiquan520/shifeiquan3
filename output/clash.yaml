@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-24 18:38:57 UTC
+# updated: 2026-12-25 01:14:09 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -728,7 +728,7 @@ proxies:
     short-id: 123abcdf
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇳🇱NL-02
+  name: 🇨🇾CY-04
 - name: 🇭🇰HK-03
   type: vmess
   server: euu1yAlfmcqvLJEx.v.3dns.vip
@@ -1068,14 +1068,14 @@ proxies:
     short-id: 1c3e8241a8743df9
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇳🇱NL-03
+  name: 🇳🇱NL-02
 - type: ss
   server: 82.38.31.35
   port: 443
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-  name: 🇳🇱NL-04
+  name: 🇳🇱NL-03
 - type: ss
   server: 18.135.28.130
   port: 443
@@ -1252,7 +1252,7 @@ proxies:
     short-id: 051f20c2344a2dfd
   flow: xtls-rprx-vision
   client-fingerprint: qq
-  name: 🇳🇱NL-05
+  name: 🇳🇱NL-04
 - type: vless
   server: 89.125.244.28
   port: 443
@@ -1685,7 +1685,7 @@ proxies:
   client-fingerprint: firefox
   name: 🇫🇮FI-04
 - type: vless
-  name: 🇳🇱NL-06
+  name: 🇳🇱NL-05
   server: 84.32.184.218
   port: 443
   uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
@@ -1952,7 +1952,7 @@ proxies:
     short-id: 76fcb5564b425e62
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-  name: 🇳🇱NL-07
+  name: 🇳🇱NL-06
 - name: 🇭🇰HK-10
   type: vmess
   server: qtkdr8jxe3wefxjm.v.3dns.vip
@@ -2187,7 +2187,7 @@ proxies:
   grpc-opts:
     grpc-service-name: fbc9077ac9ef
   client-fingerprint: firefox
-  name: 🇳🇱NL-08
+  name: 🇳🇱NL-07
 - type: vmess
   server: cindy50.ceoiii.com
   port: 36801
@@ -2548,7 +2548,7 @@ proxy-groups:
   - 🇺🇸US-15
   - 🇫🇷FR-02
   - 🇺🇸US-16
-  - 🇳🇱NL-02
+  - 🇨🇾CY-04
   - 🇭🇰HK-03
   - 🇺🇸US-17
   - 🇺🇸US-18
@@ -2576,8 +2576,8 @@ proxy-groups:
   - 🇷🇺RU-05
   - 🇽🇽XX-16
   - 🇩🇪DE-08
+  - 🇳🇱NL-02
   - 🇳🇱NL-03
-  - 🇳🇱NL-04
   - 🇬🇧GB-03
   - 🇷🇺RU-06
   - 🇺🇸US-33
@@ -2593,7 +2593,7 @@ proxy-groups:
   - 🇩🇪DE-10
   - 🇨🇦CA-03
   - 🇦🇺AU-02
-  - 🇳🇱NL-05
+  - 🇳🇱NL-04
   - 🇯🇵JP-01
   - 🇬🇧GB-07
   - 🇺🇸US-39
@@ -2629,7 +2629,7 @@ proxy-groups:
   - 🇮🇪IE-06
   - 🇽🇽XX-19
   - 🇫🇮FI-04
-  - 🇳🇱NL-06
+  - 🇳🇱NL-05
   - 🇨🇦CA-08
   - 🇫🇷FR-04
   - 🇺🇸US-51
@@ -2651,7 +2651,7 @@ proxy-groups:
   - 🇫🇮FI-05
   - 🇩🇪DE-13
   - 🇺🇸US-60
-  - 🇳🇱NL-07
+  - 🇳🇱NL-06
   - 🇭🇰HK-10
   - 🇺🇸US-61
   - 🇷🇺RU-13
@@ -2672,7 +2672,7 @@ proxy-groups:
   - 🇰🇷KR-02
   - 🇸🇪SE-02
   - 🇺🇸US-66
-  - 🇳🇱NL-08
+  - 🇳🇱NL-07
   - 🇸🇬SG-01
   - 🇩🇪DE-15
   - 🇺🇸US-67
@@ -2754,7 +2754,7 @@ proxy-groups:
   - 🇺🇸US-15
   - 🇫🇷FR-02
   - 🇺🇸US-16
-  - 🇳🇱NL-02
+  - 🇨🇾CY-04
   - 🇭🇰HK-03
   - 🇺🇸US-17
   - 🇺🇸US-18
@@ -2782,8 +2782,8 @@ proxy-groups:
   - 🇷🇺RU-05
   - 🇽🇽XX-16
   - 🇩🇪DE-08
+  - 🇳🇱NL-02
   - 🇳🇱NL-03
-  - 🇳🇱NL-04
   - 🇬🇧GB-03
   - 🇷🇺RU-06
   - 🇺🇸US-33
@@ -2799,7 +2799,7 @@ proxy-groups:
   - 🇩🇪DE-10
   - 🇨🇦CA-03
   - 🇦🇺AU-02
-  - 🇳🇱NL-05
+  - 🇳🇱NL-04
   - 🇯🇵JP-01
   - 🇬🇧GB-07
   - 🇺🇸US-39
@@ -2835,7 +2835,7 @@ proxy-groups:
   - 🇮🇪IE-06
   - 🇽🇽XX-19
   - 🇫🇮FI-04
-  - 🇳🇱NL-06
+  - 🇳🇱NL-05
   - 🇨🇦CA-08
   - 🇫🇷FR-04
   - 🇺🇸US-51
@@ -2857,7 +2857,7 @@ proxy-groups:
   - 🇫🇮FI-05
   - 🇩🇪DE-13
   - 🇺🇸US-60
-  - 🇳🇱NL-07
+  - 🇳🇱NL-06
   - 🇭🇰HK-10
   - 🇺🇸US-61
   - 🇷🇺RU-13
@@ -2878,7 +2878,7 @@ proxy-groups:
   - 🇰🇷KR-02
   - 🇸🇪SE-02
   - 🇺🇸US-66
-  - 🇳🇱NL-08
+  - 🇳🇱NL-07
   - 🇸🇬SG-01
   - 🇩🇪DE-15
   - 🇺🇸US-67
@@ -2947,7 +2947,7 @@ proxy-groups:
   - 🇺🇸US-13
   - 🇫🇷FR-02
   - 🇺🇸US-16
-  - 🇳🇱NL-02
+  - 🇨🇾CY-04
   - 🇺🇸US-18
   - 🇮🇹IT-03
   - 🇷🇺RU-04
@@ -2963,7 +2963,7 @@ proxy-groups:
   - 🇨🇦CA-02
   - 🇺🇸US-23
   - 🇱🇹LT-01
-  - 🇳🇱NL-03
+  - 🇳🇱NL-02
   - 🇷🇺RU-06
   - 🇺🇸US-33
   - 🇬🇧GB-04
@@ -2972,7 +2972,7 @@ proxy-groups:
   - 🇺🇸US-37
   - 🇨🇦CA-03
   - 🇦🇺AU-02
-  - 🇳🇱NL-05
+  - 🇳🇱NL-04
   - 🇯🇵JP-01
   - 🇷🇺RU-08
   - 🇺🇸US-40
@@ -2991,7 +2991,7 @@ proxy-groups:
   - 🇺🇸US-49
   - 🇺🇸US-50
   - 🇫🇮FI-04
-  - 🇳🇱NL-06
+  - 🇳🇱NL-05
   - 🇨🇦CA-08
   - 🇷🇺RU-10
   - 🇨🇦CA-09
@@ -3005,7 +3005,7 @@ proxy-groups:
   - 🇺🇸US-59
   - 🇫🇮FI-05
   - 🇩🇪DE-13
-  - 🇳🇱NL-07
+  - 🇳🇱NL-06
   - 🇺🇸US-61
   - 🇵🇱PL-02
   - 🇺🇸US-63
@@ -3018,7 +3018,7 @@ proxy-groups:
   - 🇷🇺RU-14
   - 🇷🇺RU-15
   - 🇸🇪SE-02
-  - 🇳🇱NL-08
+  - 🇳🇱NL-07
   - 🇩🇪DE-15
   - 🇺🇸US-68
   - 🇷🇺RU-16
@@ -3207,20 +3207,6 @@ proxy-groups:
   - 🇭🇰HK-10
   - 🇭🇰HK-12
   - 🇭🇰HK-14
-- name: 🇳🇱 荷兰
-  type: url-test
-  url: https://www.youtube.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇳🇱NL-01
-  - 🇳🇱NL-02
-  - 🇳🇱NL-03
-  - 🇳🇱NL-04
-  - 🇳🇱NL-05
-  - 🇳🇱NL-06
-  - 🇳🇱NL-07
-  - 🇳🇱NL-08
 - name: 🇬🇧 英国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3234,6 +3220,19 @@ proxy-groups:
   - 🇬🇧GB-07
   - 🇬🇧GB-13
   - 🇬🇧GB-14
+- name: 🇳🇱 荷兰
+  type: url-test
+  url: https://www.youtube.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇳🇱NL-01
+  - 🇳🇱NL-02
+  - 🇳🇱NL-03
+  - 🇳🇱NL-04
+  - 🇳🇱NL-05
+  - 🇳🇱NL-06
+  - 🇳🇱NL-07
 - name: 🇮🇪 爱尔兰
   type: url-test
   url: https://www.youtube.com/generate_204
