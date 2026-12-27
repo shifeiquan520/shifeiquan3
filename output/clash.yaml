@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-27 13:00:56 UTC
+# updated: 2026-12-27 19:36:19 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -2417,6 +2417,19 @@ proxies:
   - h2
   - http/1.1
   name: 🇷🇺RU-13
+- type: vmess
+  server: cindy50.ceoiii.com
+  port: 36801
+  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: ajax.microsoft.com
+  name: 🇸🇬SG-01
 - type: vless
   server: fn.fifapes.monster
   port: 2090
@@ -2426,16 +2439,6 @@ proxies:
   servername: fn.fifapes.monster
   client-fingerprint: chrome
   name: 🇽🇽XX-43
-- type: vless
-  server: 157.228.69.149
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: es1.efv.me
-  client-fingerprint: chrome
-  name: 🇪🇸ES-04
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2640,8 +2643,8 @@ proxy-groups:
   - 🇳🇱NL-13
   - 🇲🇽MX-02
   - 🇷🇺RU-13
+  - 🇸🇬SG-01
   - 🇽🇽XX-43
-  - 🇪🇸ES-04
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2846,8 +2849,8 @@ proxy-groups:
   - 🇳🇱NL-13
   - 🇲🇽MX-02
   - 🇷🇺RU-13
+  - 🇸🇬SG-01
   - 🇽🇽XX-43
-  - 🇪🇸ES-04
 - name: 🎬 视频
   type: select
   proxies:
@@ -2974,7 +2977,6 @@ proxy-groups:
   - 🇵🇱PL-03
   - 🇷🇺RU-13
   - 🇽🇽XX-43
-  - 🇪🇸ES-04
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.youtube.com/generate_204
