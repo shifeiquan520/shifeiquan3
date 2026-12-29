@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-29 17:06:38 UTC
+# updated: 2026-12-29 23:25:45 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -1887,19 +1887,6 @@ proxies:
   - h2
   - http/1.1
   name: 🇷🇺RU-14
-- type: vmess
-  server: cindy50.ceoiii.com
-  port: 36801
-  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: ajax.microsoft.com
-  name: 🇸🇬SG-01
 - type: vless
   server: 193.232.178.149
   port: 8443
@@ -2142,7 +2129,7 @@ proxies:
     short-id: 0123456789abcdef
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇸🇬SG-02
+  name: 🇸🇬SG-01
 - type: vless
   server: 2.27.27.64
   port: 443
@@ -2508,6 +2495,20 @@ proxies:
   alpn:
   - h2
   name: 🇺🇸US-81
+- type: vless
+  server: 78.17.112.103
+  port: 13868
+  uuid: 06d44c57-8e1a-41f4-b9c4-65d35869e078
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: www.epicgames.com
+  reality-opts:
+    public-key: 8SX8GXMe3lXOyY_acO4HFXXYJn_rOOf4zkYFrifV1Tk
+    short-id: e852dc
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  name: 🇫🇮FI-06
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2665,7 +2666,6 @@ proxy-groups:
   - 🇷🇺RU-13
   - 🇲🇽MX-02
   - 🇷🇺RU-14
-  - 🇸🇬SG-01
   - 🇸🇪SE-02
   - 🇺🇸US-61
   - 🇳🇱NL-07
@@ -2685,7 +2685,7 @@ proxy-groups:
   - 🇺🇸US-67
   - 🇯🇵JP-05
   - 🇺🇸US-68
-  - 🇸🇬SG-02
+  - 🇸🇬SG-01
   - 🇯🇵JP-06
   - 🇷🇺RU-17
   - 🇬🇧GB-12
@@ -2714,6 +2714,7 @@ proxy-groups:
   - 🇬🇧GB-14
   - 🇺🇸US-80
   - 🇺🇸US-81
+  - 🇫🇮FI-06
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2871,7 +2872,6 @@ proxy-groups:
   - 🇷🇺RU-13
   - 🇲🇽MX-02
   - 🇷🇺RU-14
-  - 🇸🇬SG-01
   - 🇸🇪SE-02
   - 🇺🇸US-61
   - 🇳🇱NL-07
@@ -2891,7 +2891,7 @@ proxy-groups:
   - 🇺🇸US-67
   - 🇯🇵JP-05
   - 🇺🇸US-68
-  - 🇸🇬SG-02
+  - 🇸🇬SG-01
   - 🇯🇵JP-06
   - 🇷🇺RU-17
   - 🇬🇧GB-12
@@ -2920,6 +2920,7 @@ proxy-groups:
   - 🇬🇧GB-14
   - 🇺🇸US-80
   - 🇺🇸US-81
+  - 🇫🇮FI-06
 - name: 🎬 视频
   type: select
   proxies:
@@ -3032,7 +3033,7 @@ proxy-groups:
   - 🇽🇽XX-24
   - 🇺🇸US-67
   - 🇯🇵JP-05
-  - 🇸🇬SG-02
+  - 🇸🇬SG-01
   - 🇯🇵JP-06
   - 🇷🇺RU-17
   - 🇽🇽XX-26
@@ -3054,6 +3055,7 @@ proxy-groups:
   - 🇨🇿CZ-01
   - 🇺🇸US-80
   - 🇺🇸US-81
+  - 🇫🇮FI-06
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3270,14 +3272,15 @@ proxy-groups:
   - 🇯🇵JP-05
   - 🇯🇵JP-06
   - 🇯🇵JP-07
-- name: 🇵🇱 波兰
+- name: 🇫🇮 芬兰
   type: url-test
   url: https://www.youtube.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇵🇱PL-01
-  - 🇵🇱PL-02
-  - 🇵🇱PL-03
+  - 🇫🇮FI-01
+  - 🇫🇮FI-04
+  - 🇫🇮FI-05
+  - 🇫🇮FI-06
 rules:
 - MATCH,🚀 节点选择
