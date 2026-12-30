@@ -1,5 +1,5 @@
 # free-nodes subscription (auto generated)
-# updated: 2026-12-30 14:03:13 UTC
+# updated: 2026-12-30 21:13:07 UTC
 # nodes: 200 (youtube reachable + real bandwidth tested)
 # usage: Clash / Clash Meta / Mihomo / Clash Verge / Stash
 # note: public free nodes, do NOT use for sensitive accounts or payments
@@ -106,19 +106,15 @@ proxies:
   password: shadowsocks
   udp: true
   name: 🇺🇸US-04
-- type: vless
-  server: 104.224.47.81
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
+- type: hysteria2
+  server: 66.70.179.198
+  port: 8445
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
   skip-cert-verify: true
-  tls: true
-  servername: crops-video.download
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  name: 🇩🇪DE-01
+  sni: vpn.local
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  name: 🇨🇦CA-01
 - type: trojan
   password: humanity
   server: 172.67.203.46
@@ -176,15 +172,21 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-  name: 🇩🇪DE-02
-- type: trojan
-  server: 159.194.246.98
-  port: 2095
-  password: 5GLNLmNZFM
+  name: 🇩🇪DE-01
+- type: vless
+  server: 151.243.137.69
+  port: 443
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
   udp: true
   skip-cert-verify: true
-  sni: 159.194.246.98
-  name: 🇷🇺RU-01
+  tls: true
+  servername: www.ubuntu.com
+  reality-opts:
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  name: 🇧🇷BR-01
 - type: vless
   name: 🇪🇪EE-01
   server: ee-2e06d85dc0.shamanapp.online
@@ -251,20 +253,20 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-  name: 🇩🇪DE-03
+  name: 🇩🇪DE-02
 - type: vless
-  server: 3e043ex.de40.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  server: 31.76.104.19
+  port: 2083
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: 3e043ex.de40.hopnode.icu
-  reality-opts:
-    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
-    short-id: 8c69d2534718cd95
-  client-fingerprint: chrome
-  name: 🇰🇷KR-02
+  servername: onecloudstream.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+  client-fingerprint: firefox
+  name: 🇱🇻LV-01
 - name: 🇽🇽XX-01
   type: vmess
   server: lcv8v9l7oyamxxfz.v.3dns.vip
@@ -332,22 +334,20 @@ proxies:
     grpc-service-name: ''
   name: 🇨🇾CY-01
 - type: vless
-  server: 177.3.209.36
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: se3.mmgse.dynv6.net
+  servername: rockdash113.argonaft2.online
   network: ws
   ws-opts:
-    path: /ws-direct-se3
+    path: /api
     headers:
-      Host: se3.mmgse.dynv6.net
+      Host: rockdash113.argonaft2.online
   client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  name: 🇸🇪SE-01
+  name: 🇷🇺RU-01
 - type: vless
   name: 🇷🇺RU-02
   server: cdn-ya.shamanapp.online
@@ -429,7 +429,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇨🇦CA-01
+  name: 🇨🇦CA-02
 - type: ss
   server: 3.252.250.91
   port: 443
@@ -438,18 +438,19 @@ proxies:
   udp: true
   name: 🇮🇪IE-03
 - type: vless
-  server: 153.56.231.190
+  server: 104.160.44.254
   port: 443
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  uuid: 0a3432cd-74b8-413a-896d-f51492b030bc
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: 3312eax.fi20.nodegate.club
+  servername: portal.citygrainla.com
   reality-opts:
-    public-key: Hbx0qgK7c4tZRCeMw5zSGIuDPUxuheA5wy2DF0uwEmc
-    short-id: cb695ffa6f1d4924
-  client-fingerprint: chrome
-  name: 🇩🇪DE-04
+    public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
+    short-id: 051f20c2344a2dfd
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  name: 🇺🇸US-11
 - name: 🇭🇰HK-01
   type: vmess
   server: 47.76.57.83
@@ -484,7 +485,7 @@ proxies:
     short-id: a7f3c91b2e6d84c0
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-  name: 🇩🇪DE-05
+  name: 🇩🇪DE-03
 - type: ss
   server: 5.188.181.201
   port: 9019
@@ -498,20 +499,20 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: yb8c8s5gpblyhia7
   udp: true
-  name: 🇩🇪DE-06
+  name: 🇩🇪DE-04
 - type: vless
-  server: us-tube-01.kolhoz.fuck-rkn.xyz
+  server: 107.172.214.195
   port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: crops-video.download
+  servername: academy.nvidia.com
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    public-key: jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  name: 🇺🇸US-11
+  client-fingerprint: firefox
+  name: 🇺🇸US-12
 - name: 🇭🇰HK-02
   type: vmess
   server: 2b9hwy8ocx7q74nm.v.3dns.vip
@@ -541,7 +542,7 @@ proxies:
     headers:
       Host: guanwang.awsno.com
   client-fingerprint: chrome
-  name: 🇺🇸US-12
+  name: 🇺🇸US-13
 - type: vless
   server: lfk45ky1.zibayeman.com
   port: 8443
@@ -569,19 +570,18 @@ proxies:
     grpc-service-name: ''
   name: 🇽🇽XX-06
 - type: vless
-  server: 196.196.149.13
-  port: 25661
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  server: swedenafteraventura.space
+  port: 443
+  uuid: 50a87e21-f0e2-4b53-a787-91adfe748f63
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: drive-spain.peregrine-sub.net
+  servername: swedenafteraventura.space
   reality-opts:
-    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
-    short-id: 515609a16c7e755d
+    public-key: TyuIIquHoesD9YwMQJHda0YZ3Hy9Dh123dQ00iGK0QY
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇳🇬NG-01
+  name: 🇽🇽XX-07
 - type: vmess
   server: 172.67.190.164
   port: 443
@@ -598,7 +598,7 @@ proxies:
     headers:
       Host: guanwang.awsno.com
   client-fingerprint: chrome
-  name: 🇺🇸US-13
+  name: 🇺🇸US-14
 - type: vless
   server: 87.199.199.45
   port: 8443
@@ -626,7 +626,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇺🇸US-14
+  name: 🇺🇸US-15
 - type: vless
   server: 38.180.204.189
   port: 443
@@ -639,23 +639,23 @@ proxies:
     public-key: _WB4K6w5EoQuBAan6fsS9NPJf5wa6ggmxIa8No93ghM
     short-id: 6553e6d9
   client-fingerprint: chrome
-  name: 🇺🇸US-15
+  name: 🇺🇸US-16
 - type: vless
-  server: vde.b.qaz.it.com
-  port: 9543
-  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+  server: 43.163.112.174
+  port: 443
+  uuid: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: storage.yandexcloud.net
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
+    public-key: mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg
+    short-id: 0123456789abcdef
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇩🇪DE-08
+  name: 🇸🇬SG-01
 - type: vless
-  name: 🇺🇸US-16
+  name: 🇺🇸US-17
   server: sg1.zestapp778.com
   port: 56984
   uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
@@ -690,7 +690,7 @@ proxies:
     short-id: 984f
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-  name: 🇽🇽XX-08
+  name: 🇽🇽XX-09
 - type: vmess
   server: 38.244.32.211
   port: 57447
@@ -701,7 +701,7 @@ proxies:
   network: ws
   ws-opts:
     path: /
-  name: 🇺🇸US-17
+  name: 🇺🇸US-18
 - type: vless
   server: yesok42v2.ip4exordir.shop
   port: 8880
@@ -711,20 +711,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-  name: 🇺🇸US-18
-- type: vless
-  server: 46.8.220.11
-  port: 443
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: tvsportslive.fr
-  reality-opts:
-    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
-    short-id: 4a6efd81
-  client-fingerprint: chrome
-  name: 🇷🇺RU-03
+  name: 🇺🇸US-19
 - name: 🇭🇰HK-03
   type: vmess
   server: euu1yAlfmcqvLJEx.v.3dns.vip
@@ -764,21 +751,14 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
-  name: 🇽🇽XX-09
+  name: 🇽🇽XX-10
 - type: ss
   server: 154.38.176.7
   port: 80
   cipher: aes-256-gcm
   password: nKeE2ZFWVaE4DyjR
   udp: true
-  name: 🇺🇸US-20
-- type: hysteria2
-  server: 48.102.130.17
-  port: 443
-  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
-  skip-cert-verify: false
-  sni: de2.substituteme.space
-  name: 🇩🇪DE-09
+  name: 🇺🇸US-21
 - type: vless
   server: 6eceedt.tr2.safetunn.shop
   port: 443
@@ -799,7 +779,7 @@ proxies:
   uuid: 399b6b23-cc40-4831-a494-61948e2df133
   udp: true
   skip-cert-verify: true
-  name: 🇽🇽XX-11
+  name: 🇽🇽XX-12
 - type: vless
   server: vbhj.dddct.us.ci
   port: 443
@@ -813,23 +793,7 @@ proxies:
     path: /UzlFfVDyqJL3rI4BWzwNzcYz
     headers:
       Host: vbhj.dddct.us.ci
-  name: 🇽🇽XX-12
-- type: vless
-  server: 196.242.10.64
-  port: 443
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: 00a70eg.il1.safetunn.shop
-  reality-opts:
-    public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
-    short-id: 93dc5bd3c245edc3
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 6b8f273de0a8
-  client-fingerprint: firefox
-  name: 🇦🇺AU-01
+  name: 🇽🇽XX-13
 - type: vless
   name: 🇬🇧GB-02
   server: 144.31.213.229
@@ -852,7 +816,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: hbGrpfvNrJsUmKmPbR3iY2
   udp: true
-  name: 🇺🇸US-21
+  name: 🇺🇸US-22
 - type: vless
   server: 45.61.188.158
   port: 8443
@@ -865,7 +829,7 @@ proxies:
     path: /
     headers:
       Host: 45.61.188.158
-  name: 🇺🇸US-22
+  name: 🇺🇸US-23
 - type: vmess
   server: mkirt.818185.xyz
   port: 443
@@ -881,8 +845,8 @@ proxies:
     path: /cI9XtKvjiIyvZXFAbvQEN
     headers:
       Host: mkirt.818185.xyz
-  name: 🇽🇽XX-13
-- name: 🇺🇸US-23
+  name: 🇽🇽XX-14
+- name: 🇺🇸US-24
   server: 104.16.162.89
   port: 8080
   type: vless
@@ -910,7 +874,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇺🇸US-24
+  name: 🇺🇸US-25
 - type: vless
   server: 45.195.137.219
   port: 8443
@@ -924,7 +888,7 @@ proxies:
     short-id: e3d38cee79d4f94c
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇺🇸US-25
+  name: 🇺🇸US-26
 - type: vmess
   server: 168.110.63.247
   port: 8081
@@ -943,28 +907,12 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-  name: 🇺🇸US-26
-- type: vless
-  server: 89.40.1.66
-  port: 443
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: 4f008dg.pl9.nodegate.club
-  reality-opts:
-    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-    short-id: 5a315c38f545398e
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c93d46252fef
-  client-fingerprint: firefox
-  name: 🇱🇹LT-01
+  name: 🇺🇸US-27
 - type: trojan
   password: MiTiVPN
   server: 146.75.57.120
   port: 443
-  name: 🇺🇸US-27
+  name: 🇺🇸US-28
   skip-cert-verify: false
   sni: firefox.com
   client-fingerprint: chrome
@@ -990,7 +938,7 @@ proxies:
     headers:
       Host: ld.223350.xyz
   client-fingerprint: chrome
-  name: 🇨🇦CA-02
+  name: 🇨🇦CA-03
 - type: vless
   server: www.cnae.top
   port: 443
@@ -1004,7 +952,7 @@ proxies:
     path: /
     headers:
       Host: t1s1.rittbo.kdns.fr
-  name: 🇽🇽XX-14
+  name: 🇽🇽XX-15
 - type: vless
   server: 16.8.9.3
   port: 443
@@ -1018,33 +966,19 @@ proxies:
     short-id: 0b65f810089fdb11
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇺🇸US-28
+  name: 🇺🇸US-29
 - type: ss
   server: 156.146.38.169
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  name: 🇺🇸US-29
-- type: vless
-  server: 94.228.222.89
-  port: 443
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: key-master-saver.com
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  name: 🇳🇱NL-04
+  name: 🇺🇸US-30
 - type: trojan
   password: UAKWGor-h0woFsxKSWK92HptcM0g2k2h
   server: 176.114.95.242
   port: 443
-  name: 🇷🇺RU-04
+  name: 🇷🇺RU-03
   sni: lt-1.1984.love
   network: tcp
 - type: vless
@@ -1061,7 +995,7 @@ proxies:
     headers:
       Host: ld.223350.xyz
   client-fingerprint: chrome
-  name: 🇨🇦CA-03
+  name: 🇨🇦CA-04
 - type: vless
   server: 155.138.156.13
   port: 8443
@@ -1076,19 +1010,7 @@ proxies:
     headers:
       Host: lfk45ky1.zibayeman.com
   client-fingerprint: chrome
-  name: 🇨🇦CA-04
-- type: vless
-  server: 196.240.4.22
-  port: 443
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: 4c922a45.ferrin.uk
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  name: 🇷🇺RU-05
+  name: 🇨🇦CA-05
 - type: trojan
   server: 104.18.152.152
   port: 443
@@ -1099,21 +1021,8 @@ proxies:
   network: ws
   ws-opts:
     path: /assignment
-  name: 🇺🇸US-31
-- type: vless
-  server: 92.243.74.21
-  port: 443
-  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: gm2.omgcloud.ru
-  reality-opts:
-    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
-  flow: xtls-rprx-vision
-  client-fingerprint: edge
-  name: 🇩🇪DE-11
-- name: 🇺🇸US-34
+  name: 🇺🇸US-32
+- name: 🇺🇸US-35
   server: 172.64.150.28
   port: 2082
   type: vless
@@ -1141,7 +1050,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇨🇦CA-06
+  name: 🇨🇦CA-07
 - type: vless
   server: bbbnhju.un2026.indevs.in
   port: 443
@@ -1155,7 +1064,7 @@ proxies:
     path: /2cCH0o9oSY1MFyEg1253o9NgB
     headers:
       Host: bbbnhju.un2026.indevs.in
-  name: 🇺🇸US-36
+  name: 🇺🇸US-37
 - name: 🇭🇰HK-04
   type: vmess
   server: 47.243.65.243
@@ -1176,7 +1085,7 @@ proxies:
   cipher: aes-128-gcm
   password: JVrsLLN1tkN8oXZO
   udp: true
-  name: 🇽🇽XX-16
+  name: 🇽🇽XX-17
 - type: vless
   server: 16.54.172.77
   port: 443
@@ -1191,7 +1100,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇨🇦CA-07
+  name: 🇨🇦CA-08
 - type: vless
   server: 40.160.14.104
   port: 8880
@@ -1201,14 +1110,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-  name: 🇺🇸US-38
-- type: hysteria2
-  server: 192.9.179.140
-  port: 51000
-  password: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
-  skip-cert-verify: true
-  sni: cn.cremedelamer.com
-  name: 🇦🇺AU-02
+  name: 🇺🇸US-39
 - name: 🇭🇰HK-05
   type: vmess
   server: 47.243.194.125
@@ -1229,7 +1131,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-  name: 🇳🇱NL-05
+  name: 🇳🇱NL-04
 - type: vless
   server: 146.235.213.231
   port: 8443
@@ -1242,7 +1144,7 @@ proxies:
     path: /
     headers:
       Host: 146.235.213.231
-  name: 🇺🇸US-40
+  name: 🇺🇸US-41
 - type: vless
   server: 162.159.152.4
   port: 443
@@ -1255,19 +1157,7 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
   client-fingerprint: chrome
-  name: 🇨🇦CA-08
-- type: vless
-  server: 48.102.213.255
-  port: 443
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: ru1.meowcat.me
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  name: 🇷🇺RU-07
+  name: 🇨🇦CA-09
 - type: trojan
   server: 104.16.174.22
   port: 443
@@ -1278,7 +1168,7 @@ proxies:
   network: ws
   ws-opts:
     path: //assignment
-  name: 🇺🇸US-41
+  name: 🇺🇸US-42
 - type: vless
   server: 91.193.58.209
   port: 80
@@ -1306,36 +1196,14 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇺🇸US-42
+  name: 🇺🇸US-43
 - type: ss
   server: 173.234.29.2
   port: 990
   cipher: chacha20-ietf-poly1305
   password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
   udp: true
-  name: 🇺🇸US-43
-- type: vless
-  server: 104.18.32.1
-  port: 443
-  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: vless.kingdudu.top
-  network: ws
-  ws-opts:
-    path: /vless-cf-ws
-    headers:
-      Host: vless.kingdudu.top
-  client-fingerprint: chrome
   name: 🇺🇸US-44
-- type: hysteria2
-  server: 45.196.221.231
-  port: 52891
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
-  name: 🇭🇰HK-06
 - type: vless
   name: 🇦🇪AE-01
   server: 188.72.103.4
@@ -1394,7 +1262,7 @@ proxies:
     short-id: 051f20c2344a2dfd
   flow: xtls-rprx-vision
   client-fingerprint: qq
-  name: 🇳🇱NL-06
+  name: 🇳🇱NL-05
 - type: vmess
   server: vg.333756.xyz
   port: 443
@@ -1410,18 +1278,7 @@ proxies:
     path: /czprTuhzc5gNlUuOCnhD
     headers:
       Host: vg.333756.xyz
-  name: 🇽🇽XX-17
-- type: trojan
-  server: zephyr-tw2.bpca2026.top
-  port: 443
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  udp: true
-  skip-cert-verify: true
-  sni: zephyr-tw2.bpca2026.top
-  network: ws
-  ws-opts:
-    path: /images
-  name: 🇹🇼TW-01
+  name: 🇽🇽XX-18
 - type: vless
   server: frfx.pafaktalaei.ir
   port: 443
@@ -1461,7 +1318,7 @@ proxies:
     grpc-service-name: ''
   alpn:
   - h2
-  name: 🇽🇽XX-18
+  name: 🇽🇽XX-19
 - name: 🇯🇵JP-04
   server: 154.36.158.197
   port: 8388
@@ -1482,7 +1339,7 @@ proxies:
     path: /
     headers:
       Host: nbhhh.mrcool.kdns.fr
-  name: 🇨🇦CA-09
+  name: 🇨🇦CA-10
 - type: vless
   server: 154.197.88.253
   port: 443
@@ -1517,7 +1374,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
   udp: true
-  name: 🇨🇦CA-10
+  name: 🇨🇦CA-11
 - type: vless
   server: 167.82.101.251
   port: 443
@@ -1554,7 +1411,7 @@ proxies:
     path: linkvws
     headers:
       Host: kampong.org
-  name: 🇨🇦CA-11
+  name: 🇨🇦CA-12
 - type: trojan
   server: www.ignitelimit.com
   port: 443
@@ -1587,9 +1444,9 @@ proxies:
     path: linkvws
     headers:
       Host: lammaland.org
-  name: 🇨🇦CA-12
+  name: 🇨🇦CA-13
 - type: hysteria2
-  name: 🇽🇽XX-19
+  name: 🇽🇽XX-20
   server: starlink-ft.251313.xyz
   port: 443
   password: https://xship.2fa.cat
@@ -1626,23 +1483,9 @@ proxies:
     path: /LtgDLBVt1BfWnGWI7hLRpJ1
     headers:
       Host: ki9i.dddct.us.ci
-  name: 🇽🇽XX-20
+  name: 🇽🇽XX-21
 - type: vless
-  server: fin1.nfnpx.online
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: fin1.nfnpx.online
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  name: 🇫🇮FI-06
-- type: vless
-  name: 🇳🇱NL-07
+  name: 🇳🇱NL-06
   server: 84.32.184.218
   port: 443
   uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
@@ -1681,20 +1524,6 @@ proxies:
   sni: 64.94.95.118
   name: 🇺🇸US-54
 - type: vless
-  server: 176.108.249.56
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: user-ru24.nfnpx.online
-  reality-opts:
-    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
-    short-id: ce4cd8d433634055
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  name: 🇷🇺RU-08
-- type: vless
   server: cf.090227.xyz
   port: 443
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
@@ -1721,7 +1550,7 @@ proxies:
     public-key: 6p0aVCkOgd-xaxqSMANYABL6O4Tdbftnxjiy5qcmISQ
     short-id: 0b
   client-fingerprint: chrome
-  name: 🇷🇺RU-09
+  name: 🇷🇺RU-04
 - type: ss
   server: 147.135.78.88
   port: 11201
@@ -1729,19 +1558,6 @@ proxies:
   password: a7f8d870c0ca04bc
   udp: true
   name: 🇺🇸US-56
-- type: vless
-  server: g.ferdolans.loc.cc
-  port: 80
-  uuid: 0d61c3c3-580b-4c3d-9a87-e8ba1f463b90
-  udp: true
-  skip-cert-verify: true
-  servername: ferdolans7.gcorecdn.com
-  network: ws
-  ws-opts:
-    path: /ferdolans7
-    headers:
-      Host: ferdolans7.gcorecdn.com
-  name: 🇺🇸US-57
 - type: vless
   server: 162.159.10.87
   port: 443
@@ -1756,7 +1572,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇨🇦CA-13
+  name: 🇨🇦CA-14
 - type: vless
   server: 154.193.55.183
   port: 443
@@ -1770,7 +1586,7 @@ proxies:
     short-id: dbbe8dca27a92c35
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇺🇸US-58
+  name: 🇺🇸US-57
 - type: vless
   server: 13.184.124.113
   port: 443
@@ -1785,7 +1601,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇺🇸US-59
+  name: 🇺🇸US-58
 - type: vmess
   server: 15.235.50.172
   port: 443
@@ -1801,7 +1617,7 @@ proxies:
     path: /linkvws
     headers:
       Host: baradiha.com
-  name: 🇨🇦CA-14
+  name: 🇨🇦CA-15
 - type: vless
   server: 162.159.60.167
   port: 443
@@ -1816,7 +1632,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇨🇦CA-15
+  name: 🇨🇦CA-16
 - type: vless
   server: aws17-c3e7.ir-learn.com
   port: 443
@@ -1831,7 +1647,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇺🇸US-61
+  name: 🇺🇸US-60
 - type: ss
   server: 154.205.152.64
   port: 11201
@@ -1839,13 +1655,6 @@ proxies:
   password: 315eb3e160cf2432
   udp: true
   name: 🇲🇽MX-01
-- type: hysteria2
-  server: 108.181.9.242
-  port: 51768
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
-  name: 🇺🇸US-62
 - type: vless
   server: cf.130519.xyz
   port: 443
@@ -1860,7 +1669,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇺🇸US-63
+  name: 🇺🇸US-61
 - type: vless
   server: 45.192.2.51
   port: 443
@@ -1874,23 +1683,16 @@ proxies:
     short-id: 364994a6f61fc955
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇧🇷BR-01
+  name: 🇧🇷BR-02
 - type: ss
   server: 154.53.63.32
   port: 443
   cipher: aes-256-gcm
   password: k6ruJuwgAUxIrkHb
   udp: true
-  name: 🇺🇸US-64
-- type: hysteria2
-  server: 108.181.17.92
-  port: 51993
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  name: 🇺🇸US-65
+  name: 🇺🇸US-62
 - type: vless
-  name: 🇫🇮FI-07
+  name: 🇫🇮FI-03
   server: 31.76.2.57
   port: 443
   uuid: abca037b-bee5-41cc-a888-0668e4c66176
@@ -1919,7 +1721,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇺🇸US-66
+  name: 🇺🇸US-63
 - type: vless
   server: 170.168.97.3
   port: 443
@@ -1938,22 +1740,8 @@ proxies:
   cipher: aes-256-gcm
   password: 7vZO55fXgXAJXa2F
   udp: true
-  name: 🇺🇸US-68
-- type: vless
-  server: nl2.nfnpx.online
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: nl2.nfnpx.online
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  name: 🇳🇱NL-08
-- name: 🇭🇰HK-10
+  name: 🇺🇸US-65
+- name: 🇭🇰HK-07
   type: vmess
   server: qtkdr8jxe3wefxjm.v.3dns.vip
   port: 443
@@ -1981,7 +1769,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇨🇦CA-17
+  name: 🇨🇦CA-18
 - type: vless
   server: 129.153.71.28
   port: 28863
@@ -1996,21 +1784,14 @@ proxies:
     headers:
       Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
   client-fingerprint: chrome
-  name: 🇺🇸US-69
+  name: 🇺🇸US-66
 - type: ss
   server: 217.77.3.68
   port: 28954
   cipher: chacha20-ietf-poly1305
   password: a586ae8d773f250f
   udp: true
-  name: 🇺🇸US-70
-- type: hysteria2
-  server: pl-reserv.alderfield.apruxdomain.xyz
-  port: 443
-  password: 26a4d668-904e-4fe9-874c-66860c593549
-  skip-cert-verify: false
-  sni: pl-reserv.alderfield.apruxdomain.xyz
-  name: 🇵🇱PL-02
+  name: 🇺🇸US-67
 - type: vless
   server: 109.120.176.37
   port: 443
@@ -2025,14 +1806,14 @@ proxies:
     headers:
       Host: sertraline.adaspoloandco.com
   client-fingerprint: chrome
-  name: 🇩🇪DE-12
+  name: 🇩🇪DE-06
 - type: ss
   server: 176.32.35.51
   port: 10910
   cipher: aes-256-gcm
   password: 895b4b796a357570
   udp: true
-  name: 🇷🇺RU-10
+  name: 🇷🇺RU-05
 - type: vless
   server: 193.202.11.141
   port: 443
@@ -2045,21 +1826,14 @@ proxies:
   ws-opts:
     path: /ws
   client-fingerprint: firefox
-  name: 🇺🇸US-71
+  name: 🇺🇸US-68
 - type: ss
   server: 92.38.149.110
   port: 31348
   cipher: chacha20-ietf-poly1305
   password: 351q6zQEEgP2hVB8WOAYmOZzzXqMq5AEVuDDOMjpnAgJMJKG
   udp: true
-  name: 🇺🇸US-72
-- type: hysteria2
-  server: 177.3.221.167
-  port: 443
-  password: 26a4d668-904e-4fe9-874c-66860c593549
-  skip-cert-verify: true
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  name: 🇩🇪DE-13
+  name: 🇺🇸US-69
 - type: vless
   server: cf.877774.xyz
   port: 443
@@ -2074,7 +1848,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇺🇸US-73
+  name: 🇺🇸US-70
 - type: vless
   server: 16.54.198.13
   port: 443
@@ -2089,7 +1863,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇨🇦CA-18
+  name: 🇨🇦CA-19
 - type: vmess
   server: 51.79.102.253
   port: 80
@@ -2100,21 +1874,7 @@ proxies:
   network: ws
   ws-opts:
     path: /IOebhLMhl1CTbFHbL95myfRX2
-  name: 🇨🇦CA-19
-- type: vless
-  server: media-pl2.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: pl2.nfnpx.online
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  name: 🇵🇱PL-03
+  name: 🇨🇦CA-20
 - type: vless
   server: store.ubi.com
   port: 443
@@ -2129,21 +1889,21 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
   client-fingerprint: chrome
-  name: 🇺🇸US-74
+  name: 🇺🇸US-71
 - type: ss
   server: 195.133.5.207
   port: 20188
   cipher: aes-256-gcm
   password: bdb313adf74c2ede
   udp: true
-  name: 🇷🇺RU-12
+  name: 🇷🇺RU-07
 - type: ss
   server: 172.104.155.224
   port: 443
   cipher: xchacha20-ietf-poly1305
   password: qmbcgzlvmrrokfkh
   udp: true
-  name: 🇩🇪DE-14
+  name: 🇩🇪DE-07
 - type: ss
   server: 185.163.1.90
   port: 11201
@@ -2151,19 +1911,6 @@ proxies:
   password: 2b195d916cb84007
   udp: true
   name: 🇲🇽MX-02
-- type: vless
-  server: 5k7bjl.edge-assets.ru
-  port: 443
-  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: 5k7bjl.edge-assets.ru
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  name: 🇷🇺RU-13
 - type: vless
   server: 185.193.29.123
   port: 443
@@ -2186,7 +1933,7 @@ proxies:
   skip-cert-verify: true
   servername: fn.fifapes.monster
   client-fingerprint: chrome
-  name: 🇽🇽XX-22
+  name: 🇽🇽XX-23
 - type: vless
   server: aws18-b40e.ir-learn.com
   port: 443
@@ -2201,30 +1948,14 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - http/1.1
-  name: 🇺🇸US-75
+  name: 🇺🇸US-72
 - type: ss
   server: 94.72.127.58
   port: 80
   cipher: aes-256-gcm
   password: jJHq807bQ7TM0yOh
   udp: true
-  name: 🇺🇸US-76
-- type: vless
-  server: 188.190.23.120
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: 6484e3g.ch3.nodegate.club
-  reality-opts:
-    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
-    short-id: f385d1e19e771e35
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fbc9077ac9ef
-  client-fingerprint: firefox
-  name: 🇳🇱NL-09
+  name: 🇺🇸US-73
 - type: vless
   server: 18.239.134.69
   port: 80
@@ -2251,7 +1982,7 @@ proxies:
     short-id: 373e14d458
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-  name: 🇺🇸US-77
+  name: 🇺🇸US-74
 - type: vmess
   server: 209.54.104.219
   port: 43966
@@ -2259,23 +1990,9 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-  name: 🇺🇸US-78
+  name: 🇺🇸US-75
 - type: vless
-  server: 104.160.44.254
-  port: 443
-  uuid: 0a3432cd-74b8-413a-896d-f51492b030bc
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: portal.citygrainla.com
-  reality-opts:
-    public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
-    short-id: 051f20c2344a2dfd
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  name: 🇺🇸US-79
-- type: vless
-  name: 🇷🇺RU-14
+  name: 🇷🇺RU-08
   server: 186.246.9.29
   port: 443
   uuid: b2847c3b-5278-4b06-9c66-bc919d2dfec7
@@ -2311,27 +2028,14 @@ proxies:
   network: ws
   ws-opts:
     path: /v1
-  name: 🇷🇺RU-15
+  name: 🇷🇺RU-09
 - type: ss
   server: 148.113.139.160
   port: 46534
   cipher: chacha20-ietf-poly1305
   password: 7a106afc33eaa261
   udp: true
-  name: 🇨🇦CA-20
-- type: vless
-  server: 107.172.214.195
-  port: 443
-  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: academy.nvidia.com
-  reality-opts:
-    public-key: jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  name: 🇺🇸US-80
+  name: 🇨🇦CA-21
 - type: vless
   server: 193.232.178.149
   port: 8443
@@ -2346,14 +2050,14 @@ proxies:
     headers:
       Host: edge.yzkvm.top
   client-fingerprint: chrome
-  name: 🇸🇪SE-02
+  name: 🇸🇪SE-01
 - type: ss
   server: 68.233.32.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-81
+  name: 🇺🇸US-76
 - type: vmess
   server: t65.o1o.indevs.in
   port: 80
@@ -2366,19 +2070,6 @@ proxies:
     path: /GgigazFGDLgFWDItkD5XgXAL
     headers:
       Host: t65.O1o.InDEVS.in
-  name: 🇽🇽XX-24
-- type: vless
-  server: swedenafteraventura.space
-  port: 443
-  uuid: 50a87e21-f0e2-4b53-a787-91adfe748f63
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: swedenafteraventura.space
-  reality-opts:
-    public-key: TyuIIquHoesD9YwMQJHda0YZ3Hy9Dh123dQ00iGK0QY
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
   name: 🇽🇽XX-25
 - type: vless
   server: www.true.th
@@ -2392,7 +2083,7 @@ proxies:
     path: /
     headers:
       Host: d2pwbkmfr5lxa4.cloudfront.net
-  name: 🇺🇸US-82
+  name: 🇺🇸US-77
 - type: vless
   server: 185.136.12.190
   port: 443
@@ -2404,7 +2095,7 @@ proxies:
   client-fingerprint: firefox
   alpn:
   - h2
-  name: 🇩🇪DE-15
+  name: 🇩🇪DE-08
 - type: vless
   server: xx.jimobenpao.com
   port: 443
@@ -2429,21 +2120,7 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-  name: 🇺🇸US-83
-- type: vless
-  server: 43.163.112.174
-  port: 443
-  uuid: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg
-    short-id: 0123456789abcdef
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  name: 🇸🇬SG-01
+  name: 🇺🇸US-78
 - type: vless
   server: 199.232.78.159
   port: 443
@@ -2458,14 +2135,14 @@ proxies:
     headers:
       Host: pan11.global.ssl.fastly.net
   client-fingerprint: chrome
-  name: 🇺🇸US-84
+  name: 🇺🇸US-79
 - type: vless
   server: 47.82.120.47
   port: 43630
   uuid: 01a95af3-a2f6-453e-9f88-b2fc011627cc
   udp: true
   skip-cert-verify: true
-  name: 🇭🇰HK-13
+  name: 🇭🇰HK-10
 - type: ss
   server: 20.90.75.215
   port: 443
@@ -2499,7 +2176,7 @@ proxies:
   tls: true
   servername: ddc-akn.astralweb.tech
   client-fingerprint: firefox
-  name: 🇩🇪DE-16
+  name: 🇩🇪DE-09
 - type: vless
   server: 77.105.163.46
   port: 443
@@ -2514,7 +2191,7 @@ proxies:
     headers:
       Host: ov186.ochmaybrooooo.online
   client-fingerprint: chrome
-  name: 🇷🇺RU-16
+  name: 🇷🇺RU-10
 - type: ss
   server: 149.102.132.180
   port: 443
@@ -2522,6 +2199,364 @@ proxies:
   password: ZTiO11KwZG3S7aET
   udp: true
   name: 🇬🇧GB-12
+- type: vless
+  name: 🇭🇰HK-11
+  server: 152.175.6.229
+  port: 31884
+  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  packet-encoding: xudp
+  network: tcp
+  encryption: none
+  servername: hk010.zestapp778.com
+- type: vless
+  server: 3.170.185.91
+  port: 80
+  uuid: 89c3b66f-c849-4602-a5a8-84b6f06af478
+  udp: true
+  skip-cert-verify: true
+  servername: d2pwbkmfr5lxa4.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d2pwbkmfr5lxa4.cloudfront.net
+  name: 🇺🇸US-82
+- type: vless
+  server: 82.40.42.204
+  port: 8443
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: rubifen.adaspoloandco.com
+  network: ws
+  ws-opts:
+    path: /GOrbEh
+    headers:
+      Host: rubifen.adaspoloandco.com
+  client-fingerprint: chrome
+  name: 🇯🇵JP-08
+- type: vless
+  server: 3.19.178.72
+  port: 443
+  uuid: 57c405e5-814d-428a-b039-86c1d5a2ea36
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: aws79-5734.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=dn0y3998efafvbtn02ldk0i10w876sl8wmb9w4ufthwcx1qv38cdrh2utbqzwpvh
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  name: 🇺🇸US-83
+- type: ss
+  server: 154.53.57.143
+  port: 80
+  cipher: aes-256-gcm
+  password: uwmRUOVM5ljNAtPj
+  udp: true
+  name: 🇺🇸US-84
+- type: vless
+  server: 2.27.27.64
+  port: 443
+  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: jp.musicwave.net
+  reality-opts:
+    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
+    short-id: 825d392c67e4
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  name: 🇯🇵JP-09
+- type: vless
+  server: 213.226.112.19
+  port: 443
+  uuid: de34642f-21d7-49d2-a8ff-aad30750a929
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: id.pervye.ru
+  reality-opts:
+    public-key: y9hgkaFKFTgKL5PHsksGNKuSrd7jBysJ6rBHktu2k1o
+    short-id: 6ba85179e30d4fc2
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  name: 🇷🇺RU-11
+- type: ss
+  server: 95.111.250.4
+  port: 80
+  cipher: aes-256-gcm
+  password: BbOUgNLUyT6rdrxE
+  udp: true
+  name: 🇫🇷FR-02
+- type: vless
+  server: 88.218.44.4
+  port: 443
+  uuid: 7c74b0e4-f132-5583-4692-622a7d6b71a4
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: dl.google.com
+  reality-opts:
+    public-key: Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8
+  client-fingerprint: chrome
+  name: 🇺🇸US-87
+- type: vless
+  server: 45.192.200.66
+  port: 8443
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: rubifen.adaspoloandco.com
+  network: ws
+  ws-opts:
+    path: /GOrbEh
+    headers:
+      Host: rubifen.adaspoloandco.com
+  client-fingerprint: chrome
+  name: 🇯🇵JP-10
+- type: vless
+  server: 152.67.255.223
+  port: 443
+  uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
+  udp: true
+  skip-cert-verify: true
+  servername: 152.67.255.223
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.67.255.223
+  name: 🇺🇸US-88
+- type: vless
+  server: 104.21.27.154
+  port: 443
+  uuid: 5196aae7-1479-4f3c-978b-68e74977b509
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: jjjiu.99890604.xyz
+  network: ws
+  ws-opts:
+    path: /vzwyBIUYH4vYIKMBivnR3
+    headers:
+      Host: jjjiu.99890604.xyz
+  name: 🇺🇸US-89
+- type: vless
+  name: 🇽🇽XX-30
+  server: cz.pythonmakemigreat.wiki
+  port: 61374
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  packet-encoding: xudp
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  network: xhttp
+  xhttp-opts:
+    host: cz.pythonmakemigreat.wiki
+    path: /
+    mode: packet-up
+    x-padding-bytes: 100-500
+    reuse-settings:
+      max-connections: '3'
+  encryption: none
+  servername: cz.pythonmakemigreat.wiki
+- type: vless
+  server: 104.26.2.173
+  port: 443
+  uuid: 4d10c997-4781-4cd9-82c3-15453523e12c
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: support.zoom.us.yxls.eu.cc
+  network: ws
+  ws-opts:
+    path: /sg-melbi
+    headers:
+      Host: support.zoom.us.yxls.eu.cc
+  client-fingerprint: chrome
+  name: 🇺🇸US-90
+- type: vless
+  server: 104.171.137.176
+  port: 2200
+  uuid: 43874ef1-1f74-4b8b-bc84-1d13caabd71b
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /v1
+  name: 🇷🇺RU-12
+- type: ss
+  server: 195.154.202.112
+  port: 18292
+  cipher: aes-128-gcm
+  password: Hc2yn6UjVCbaPO33TQ93MUtofOLRHm7A
+  udp: true
+  name: 🇫🇷FR-03
+- type: vless
+  name: 🇮🇷IR-01
+  server: tunell2027.crackerbinam.org
+  port: 48312
+  uuid: f47057d5-120d-4b42-b6d6-30469aef6813
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  packet-encoding: xudp
+  reality-opts:
+    public-key: d9eM_jy8ztZrOf3DMq1m55VQSo7bnKcG1dRnO9ktJ2Y
+    short-id: 902c315efc
+    _spider-x: /
+  network: http
+  http-opts:
+    headers:
+      Host:
+      - technolife.com
+    path:
+    - /
+  encryption: none
+  servername: www.cloudflare.com
+- type: vless
+  server: 104.17.121.110
+  port: 8880
+  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
+  udp: true
+  skip-cert-verify: true
+  servername: svn-panel-team.lorqino.ir
+  network: ws
+  ws-opts:
+    path: /mmd
+    v2ray-http-upgrade: true
+    headers:
+      Host: svn-panel-team.lorqino.ir
+  name: 🇺🇸US-91
+- type: vless
+  server: 217.177.74.229
+  port: 443
+  uuid: 23e18cb4-9db3-4eb1-93d3-26c62095159d
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: yandex.ru
+  reality-opts:
+    public-key: xSvlclDt9Oz7WKqoCCyuT3mEGnLwyp5ciOUClsZADH8
+    short-id: d4331052
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  name: 🇷🇺RU-13
+- type: vmess
+  server: 94.232.247.165
+  port: 45653
+  uuid: 9e91d19a-c73f-4276-adbc-b337c374259c
+  alterId: 0
+  cipher: auto
+  udp: true
+  name: 🇳🇱NL-07
+- type: vless
+  name: 🇺🇸US-93
+  server: 146.75.59.186
+  port: 443
+  uuid: e9a9d2ba-8c33-4e5e-a903-efa595db2fff
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  packet-encoding: xudp
+  network: ws
+  ws-opts:
+    headers:
+      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
+    path: /?TELEGRAM---------TOOTFFARANGI
+  encryption: none
+  servername: firefox.com
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+- type: vless
+  server: 104.21.88.174
+  port: 2052
+  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
+  udp: true
+  skip-cert-verify: true
+  servername: nexo.xelviro.ir
+  network: ws
+  ws-opts:
+    path: /wss
+    v2ray-http-upgrade: true
+    headers:
+      Host: nexo.xelviro.ir
+  name: 🇺🇸US-94
+- type: vless
+  server: 138.124.181.52
+  port: 13868
+  uuid: 06d44c57-8e1a-41f4-b9c4-65d35869e078
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: www.ea.com
+  reality-opts:
+    public-key: W24D31y_1ZaASX1bq3d85DQaQd_3NcJQCvg1wmCn-Uo
+    short-id: e852dc
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  name: 🇪🇸ES-08
+- type: ss
+  server: 20.108.9.179
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: kaQH3hGdcP80XEDI
+  udp: true
+  name: 🇬🇧GB-13
+- type: vless
+  name: 🇺🇸US-96
+  server: 199.232.239.239
+  port: 443
+  uuid: 36805edb-1e85-4199-a59f-117010b70017
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  skip-cert-verify: false
+  packet-encoding: xudp
+  network: ws
+  ws-opts:
+    headers:
+      Host: mpkoe7ypcibr80p102020123.global.ssl.fastly.net
+    path: /@CloudVPNchannel/@CloudVPNchannel/@CloudVPNchannel/@CloudVPNchannel/@CloudVPNchannel/@CloudVPNchannel?ed
+  encryption: none
+  servername: firefox.com
+  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
+- type: vless
+  server: 2.27.56.216
+  port: 443
+  uuid: 5d577f62-28a8-4b7e-9441-9307b6132065
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: sun10-67.vkuserphoto.ru
+  reality-opts:
+    public-key: 8R416wHsKA_fipQLIw2gceCaTTBJIZRMwGjNTURAx3I
+    short-id: ad55857184e91aad
+  client-fingerprint: qq
+  name: 🇸🇪SE-02
+- type: ss
+  server: 192.124.175.150
+  port: 8388
+  cipher: aes-256-gcm
+  password: sFR76MlTsg31vH2z
+  udp: true
+  name: 🇫🇷FR-04
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -2534,200 +2569,200 @@ proxy-groups:
   - 🇺🇸US-02
   - 🇺🇸US-03
   - 🇺🇸US-04
-  - 🇩🇪DE-01
+  - 🇨🇦CA-01
   - 🇺🇸US-05
   - 🇺🇸US-06
   - 🇮🇪IE-01
   - 🇰🇷KR-01
-  - 🇩🇪DE-02
-  - 🇷🇺RU-01
+  - 🇩🇪DE-01
+  - 🇧🇷BR-01
   - 🇪🇪EE-01
   - 🇵🇱PL-01
   - 🇳🇱NL-02
   - 🇺🇸US-08
-  - 🇩🇪DE-03
-  - 🇰🇷KR-02
+  - 🇩🇪DE-02
+  - 🇱🇻LV-01
   - 🇽🇽XX-01
   - 🇽🇽XX-02
   - 🇺🇸US-10
   - 🇯🇵JP-01
   - 🇮🇪IE-02
   - 🇨🇾CY-01
-  - 🇸🇪SE-01
+  - 🇷🇺RU-01
   - 🇷🇺RU-02
   - 🇽🇽XX-03
   - 🇨🇱CL-01
-  - 🇨🇦CA-01
+  - 🇨🇦CA-02
   - 🇮🇪IE-03
-  - 🇩🇪DE-04
+  - 🇺🇸US-11
   - 🇭🇰HK-01
   - 🇽🇽XX-04
-  - 🇩🇪DE-05
+  - 🇩🇪DE-03
   - 🇪🇸ES-01
-  - 🇩🇪DE-06
-  - 🇺🇸US-11
-  - 🇭🇰HK-02
+  - 🇩🇪DE-04
   - 🇺🇸US-12
+  - 🇭🇰HK-02
+  - 🇺🇸US-13
   - 🇽🇽XX-05
   - 🇽🇽XX-06
-  - 🇳🇬NG-01
-  - 🇺🇸US-13
-  - 🇳🇱NL-03
+  - 🇽🇽XX-07
   - 🇺🇸US-14
+  - 🇳🇱NL-03
   - 🇺🇸US-15
-  - 🇩🇪DE-08
   - 🇺🇸US-16
-  - 🇮🇹IT-01
-  - 🇽🇽XX-08
+  - 🇸🇬SG-01
   - 🇺🇸US-17
+  - 🇮🇹IT-01
+  - 🇽🇽XX-09
   - 🇺🇸US-18
-  - 🇷🇺RU-03
+  - 🇺🇸US-19
   - 🇭🇰HK-03
   - 🇦🇲AM-01
-  - 🇽🇽XX-09
-  - 🇺🇸US-20
-  - 🇩🇪DE-09
-  - 🇫🇮FI-01
-  - 🇽🇽XX-11
-  - 🇽🇽XX-12
-  - 🇦🇺AU-01
-  - 🇬🇧GB-02
+  - 🇽🇽XX-10
   - 🇺🇸US-21
-  - 🇺🇸US-22
+  - 🇫🇮FI-01
+  - 🇽🇽XX-12
   - 🇽🇽XX-13
+  - 🇬🇧GB-02
+  - 🇺🇸US-22
   - 🇺🇸US-23
+  - 🇽🇽XX-14
   - 🇺🇸US-24
   - 🇺🇸US-25
-  - 🇯🇵JP-02
   - 🇺🇸US-26
-  - 🇱🇹LT-01
+  - 🇯🇵JP-02
   - 🇺🇸US-27
-  - 🇨🇦CA-02
-  - 🇽🇽XX-14
   - 🇺🇸US-28
-  - 🇺🇸US-29
-  - 🇳🇱NL-04
-  - 🇷🇺RU-04
   - 🇨🇦CA-03
+  - 🇽🇽XX-15
+  - 🇺🇸US-29
+  - 🇺🇸US-30
+  - 🇷🇺RU-03
   - 🇨🇦CA-04
-  - 🇷🇺RU-05
-  - 🇺🇸US-31
-  - 🇩🇪DE-11
-  - 🇺🇸US-34
-  - 🇨🇦CA-06
-  - 🇺🇸US-36
-  - 🇭🇰HK-04
-  - 🇽🇽XX-16
+  - 🇨🇦CA-05
+  - 🇺🇸US-32
+  - 🇺🇸US-35
   - 🇨🇦CA-07
-  - 🇺🇸US-38
-  - 🇦🇺AU-02
-  - 🇭🇰HK-05
-  - 🇳🇱NL-05
-  - 🇺🇸US-40
+  - 🇺🇸US-37
+  - 🇭🇰HK-04
+  - 🇽🇽XX-17
   - 🇨🇦CA-08
-  - 🇷🇺RU-07
+  - 🇺🇸US-39
+  - 🇭🇰HK-05
+  - 🇳🇱NL-04
   - 🇺🇸US-41
-  - 🇬🇧GB-03
+  - 🇨🇦CA-09
   - 🇺🇸US-42
+  - 🇬🇧GB-03
   - 🇺🇸US-43
   - 🇺🇸US-44
-  - 🇭🇰HK-06
   - 🇦🇪AE-01
-  - 🇳🇱NL-06
-  - 🇽🇽XX-17
-  - 🇹🇼TW-01
+  - 🇳🇱NL-05
+  - 🇽🇽XX-18
   - 🇺🇸US-48
   - 🇯🇵JP-03
-  - 🇽🇽XX-18
+  - 🇽🇽XX-19
   - 🇯🇵JP-04
-  - 🇨🇦CA-09
+  - 🇨🇦CA-10
   - 🇯🇵JP-05
   - 🇯🇵JP-06
-  - 🇨🇦CA-10
+  - 🇨🇦CA-11
   - 🇺🇸US-50
   - 🇨🇭CH-01
-  - 🇨🇦CA-11
+  - 🇨🇦CA-12
   - 🇺🇸US-51
   - 🇨🇭CH-02
-  - 🇨🇦CA-12
-  - 🇽🇽XX-19
-  - 🇺🇸US-52
+  - 🇨🇦CA-13
   - 🇽🇽XX-20
-  - 🇫🇮FI-06
-  - 🇳🇱NL-07
+  - 🇺🇸US-52
+  - 🇽🇽XX-21
+  - 🇳🇱NL-06
   - 🇺🇸US-53
   - 🇺🇸US-54
-  - 🇷🇺RU-08
   - 🇺🇸US-55
-  - 🇷🇺RU-09
+  - 🇷🇺RU-04
   - 🇺🇸US-56
-  - 🇺🇸US-57
-  - 🇨🇦CA-13
-  - 🇺🇸US-58
-  - 🇺🇸US-59
   - 🇨🇦CA-14
+  - 🇺🇸US-57
+  - 🇺🇸US-58
   - 🇨🇦CA-15
-  - 🇺🇸US-61
+  - 🇨🇦CA-16
+  - 🇺🇸US-60
   - 🇲🇽MX-01
+  - 🇺🇸US-61
+  - 🇧🇷BR-02
   - 🇺🇸US-62
+  - 🇫🇮FI-03
   - 🇺🇸US-63
-  - 🇧🇷BR-01
-  - 🇺🇸US-64
-  - 🇺🇸US-65
-  - 🇫🇮FI-07
-  - 🇺🇸US-66
   - 🇪🇸ES-04
+  - 🇺🇸US-65
+  - 🇭🇰HK-07
+  - 🇨🇦CA-18
+  - 🇺🇸US-66
+  - 🇺🇸US-67
+  - 🇩🇪DE-06
+  - 🇷🇺RU-05
   - 🇺🇸US-68
-  - 🇳🇱NL-08
-  - 🇭🇰HK-10
-  - 🇨🇦CA-17
   - 🇺🇸US-69
   - 🇺🇸US-70
-  - 🇵🇱PL-02
-  - 🇩🇪DE-12
-  - 🇷🇺RU-10
-  - 🇺🇸US-71
-  - 🇺🇸US-72
-  - 🇩🇪DE-13
-  - 🇺🇸US-73
-  - 🇨🇦CA-18
   - 🇨🇦CA-19
-  - 🇵🇱PL-03
-  - 🇺🇸US-74
-  - 🇷🇺RU-12
-  - 🇩🇪DE-14
+  - 🇨🇦CA-20
+  - 🇺🇸US-71
+  - 🇷🇺RU-07
+  - 🇩🇪DE-07
   - 🇲🇽MX-02
-  - 🇷🇺RU-13
   - 🇫🇷FR-01
-  - 🇽🇽XX-22
-  - 🇺🇸US-75
-  - 🇺🇸US-76
-  - 🇳🇱NL-09
+  - 🇽🇽XX-23
+  - 🇺🇸US-72
+  - 🇺🇸US-73
   - 🇹🇭TH-01
+  - 🇺🇸US-74
+  - 🇺🇸US-75
+  - 🇷🇺RU-08
+  - 🇯🇵JP-07
+  - 🇷🇺RU-09
+  - 🇨🇦CA-21
+  - 🇸🇪SE-01
+  - 🇺🇸US-76
+  - 🇽🇽XX-25
   - 🇺🇸US-77
+  - 🇩🇪DE-08
+  - 🇽🇽XX-26
   - 🇺🇸US-78
   - 🇺🇸US-79
-  - 🇷🇺RU-14
-  - 🇯🇵JP-07
-  - 🇷🇺RU-15
-  - 🇨🇦CA-20
-  - 🇺🇸US-80
-  - 🇸🇪SE-02
-  - 🇺🇸US-81
-  - 🇽🇽XX-24
-  - 🇽🇽XX-25
-  - 🇺🇸US-82
-  - 🇩🇪DE-15
-  - 🇽🇽XX-26
-  - 🇺🇸US-83
-  - 🇸🇬SG-01
-  - 🇺🇸US-84
-  - 🇭🇰HK-13
+  - 🇭🇰HK-10
   - 🇬🇧GB-11
   - 🇽🇽XX-28
-  - 🇩🇪DE-16
-  - 🇷🇺RU-16
+  - 🇩🇪DE-09
+  - 🇷🇺RU-10
   - 🇬🇧GB-12
+  - 🇭🇰HK-11
+  - 🇺🇸US-82
+  - 🇯🇵JP-08
+  - 🇺🇸US-83
+  - 🇺🇸US-84
+  - 🇯🇵JP-09
+  - 🇷🇺RU-11
+  - 🇫🇷FR-02
+  - 🇺🇸US-87
+  - 🇯🇵JP-10
+  - 🇺🇸US-88
+  - 🇺🇸US-89
+  - 🇽🇽XX-30
+  - 🇺🇸US-90
+  - 🇷🇺RU-12
+  - 🇫🇷FR-03
+  - 🇮🇷IR-01
+  - 🇺🇸US-91
+  - 🇷🇺RU-13
+  - 🇳🇱NL-07
+  - 🇺🇸US-93
+  - 🇺🇸US-94
+  - 🇪🇸ES-08
+  - 🇬🇧GB-13
+  - 🇺🇸US-96
+  - 🇸🇪SE-02
+  - 🇫🇷FR-04
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -2740,200 +2775,200 @@ proxy-groups:
   - 🇺🇸US-02
   - 🇺🇸US-03
   - 🇺🇸US-04
-  - 🇩🇪DE-01
+  - 🇨🇦CA-01
   - 🇺🇸US-05
   - 🇺🇸US-06
   - 🇮🇪IE-01
   - 🇰🇷KR-01
-  - 🇩🇪DE-02
-  - 🇷🇺RU-01
+  - 🇩🇪DE-01
+  - 🇧🇷BR-01
   - 🇪🇪EE-01
   - 🇵🇱PL-01
   - 🇳🇱NL-02
   - 🇺🇸US-08
-  - 🇩🇪DE-03
-  - 🇰🇷KR-02
+  - 🇩🇪DE-02
+  - 🇱🇻LV-01
   - 🇽🇽XX-01
   - 🇽🇽XX-02
   - 🇺🇸US-10
   - 🇯🇵JP-01
   - 🇮🇪IE-02
   - 🇨🇾CY-01
-  - 🇸🇪SE-01
+  - 🇷🇺RU-01
   - 🇷🇺RU-02
   - 🇽🇽XX-03
   - 🇨🇱CL-01
-  - 🇨🇦CA-01
+  - 🇨🇦CA-02
   - 🇮🇪IE-03
-  - 🇩🇪DE-04
+  - 🇺🇸US-11
   - 🇭🇰HK-01
   - 🇽🇽XX-04
-  - 🇩🇪DE-05
+  - 🇩🇪DE-03
   - 🇪🇸ES-01
-  - 🇩🇪DE-06
-  - 🇺🇸US-11
-  - 🇭🇰HK-02
+  - 🇩🇪DE-04
   - 🇺🇸US-12
+  - 🇭🇰HK-02
+  - 🇺🇸US-13
   - 🇽🇽XX-05
   - 🇽🇽XX-06
-  - 🇳🇬NG-01
-  - 🇺🇸US-13
-  - 🇳🇱NL-03
+  - 🇽🇽XX-07
   - 🇺🇸US-14
+  - 🇳🇱NL-03
   - 🇺🇸US-15
-  - 🇩🇪DE-08
   - 🇺🇸US-16
-  - 🇮🇹IT-01
-  - 🇽🇽XX-08
+  - 🇸🇬SG-01
   - 🇺🇸US-17
+  - 🇮🇹IT-01
+  - 🇽🇽XX-09
   - 🇺🇸US-18
-  - 🇷🇺RU-03
+  - 🇺🇸US-19
   - 🇭🇰HK-03
   - 🇦🇲AM-01
-  - 🇽🇽XX-09
-  - 🇺🇸US-20
-  - 🇩🇪DE-09
-  - 🇫🇮FI-01
-  - 🇽🇽XX-11
-  - 🇽🇽XX-12
-  - 🇦🇺AU-01
-  - 🇬🇧GB-02
+  - 🇽🇽XX-10
   - 🇺🇸US-21
-  - 🇺🇸US-22
+  - 🇫🇮FI-01
+  - 🇽🇽XX-12
   - 🇽🇽XX-13
+  - 🇬🇧GB-02
+  - 🇺🇸US-22
   - 🇺🇸US-23
+  - 🇽🇽XX-14
   - 🇺🇸US-24
   - 🇺🇸US-25
-  - 🇯🇵JP-02
   - 🇺🇸US-26
-  - 🇱🇹LT-01
+  - 🇯🇵JP-02
   - 🇺🇸US-27
-  - 🇨🇦CA-02
-  - 🇽🇽XX-14
   - 🇺🇸US-28
-  - 🇺🇸US-29
-  - 🇳🇱NL-04
-  - 🇷🇺RU-04
   - 🇨🇦CA-03
+  - 🇽🇽XX-15
+  - 🇺🇸US-29
+  - 🇺🇸US-30
+  - 🇷🇺RU-03
   - 🇨🇦CA-04
-  - 🇷🇺RU-05
-  - 🇺🇸US-31
-  - 🇩🇪DE-11
-  - 🇺🇸US-34
-  - 🇨🇦CA-06
-  - 🇺🇸US-36
-  - 🇭🇰HK-04
-  - 🇽🇽XX-16
+  - 🇨🇦CA-05
+  - 🇺🇸US-32
+  - 🇺🇸US-35
   - 🇨🇦CA-07
-  - 🇺🇸US-38
-  - 🇦🇺AU-02
-  - 🇭🇰HK-05
-  - 🇳🇱NL-05
-  - 🇺🇸US-40
+  - 🇺🇸US-37
+  - 🇭🇰HK-04
+  - 🇽🇽XX-17
   - 🇨🇦CA-08
-  - 🇷🇺RU-07
+  - 🇺🇸US-39
+  - 🇭🇰HK-05
+  - 🇳🇱NL-04
   - 🇺🇸US-41
-  - 🇬🇧GB-03
+  - 🇨🇦CA-09
   - 🇺🇸US-42
+  - 🇬🇧GB-03
   - 🇺🇸US-43
   - 🇺🇸US-44
-  - 🇭🇰HK-06
   - 🇦🇪AE-01
-  - 🇳🇱NL-06
-  - 🇽🇽XX-17
-  - 🇹🇼TW-01
+  - 🇳🇱NL-05
+  - 🇽🇽XX-18
   - 🇺🇸US-48
   - 🇯🇵JP-03
-  - 🇽🇽XX-18
+  - 🇽🇽XX-19
   - 🇯🇵JP-04
-  - 🇨🇦CA-09
+  - 🇨🇦CA-10
   - 🇯🇵JP-05
   - 🇯🇵JP-06
-  - 🇨🇦CA-10
+  - 🇨🇦CA-11
   - 🇺🇸US-50
   - 🇨🇭CH-01
-  - 🇨🇦CA-11
+  - 🇨🇦CA-12
   - 🇺🇸US-51
   - 🇨🇭CH-02
-  - 🇨🇦CA-12
-  - 🇽🇽XX-19
-  - 🇺🇸US-52
+  - 🇨🇦CA-13
   - 🇽🇽XX-20
-  - 🇫🇮FI-06
-  - 🇳🇱NL-07
+  - 🇺🇸US-52
+  - 🇽🇽XX-21
+  - 🇳🇱NL-06
   - 🇺🇸US-53
   - 🇺🇸US-54
-  - 🇷🇺RU-08
   - 🇺🇸US-55
-  - 🇷🇺RU-09
+  - 🇷🇺RU-04
   - 🇺🇸US-56
-  - 🇺🇸US-57
-  - 🇨🇦CA-13
-  - 🇺🇸US-58
-  - 🇺🇸US-59
   - 🇨🇦CA-14
+  - 🇺🇸US-57
+  - 🇺🇸US-58
   - 🇨🇦CA-15
-  - 🇺🇸US-61
+  - 🇨🇦CA-16
+  - 🇺🇸US-60
   - 🇲🇽MX-01
+  - 🇺🇸US-61
+  - 🇧🇷BR-02
   - 🇺🇸US-62
+  - 🇫🇮FI-03
   - 🇺🇸US-63
-  - 🇧🇷BR-01
-  - 🇺🇸US-64
-  - 🇺🇸US-65
-  - 🇫🇮FI-07
-  - 🇺🇸US-66
   - 🇪🇸ES-04
+  - 🇺🇸US-65
+  - 🇭🇰HK-07
+  - 🇨🇦CA-18
+  - 🇺🇸US-66
+  - 🇺🇸US-67
+  - 🇩🇪DE-06
+  - 🇷🇺RU-05
   - 🇺🇸US-68
-  - 🇳🇱NL-08
-  - 🇭🇰HK-10
-  - 🇨🇦CA-17
   - 🇺🇸US-69
   - 🇺🇸US-70
-  - 🇵🇱PL-02
-  - 🇩🇪DE-12
-  - 🇷🇺RU-10
-  - 🇺🇸US-71
-  - 🇺🇸US-72
-  - 🇩🇪DE-13
-  - 🇺🇸US-73
-  - 🇨🇦CA-18
   - 🇨🇦CA-19
-  - 🇵🇱PL-03
-  - 🇺🇸US-74
-  - 🇷🇺RU-12
-  - 🇩🇪DE-14
+  - 🇨🇦CA-20
+  - 🇺🇸US-71
+  - 🇷🇺RU-07
+  - 🇩🇪DE-07
   - 🇲🇽MX-02
-  - 🇷🇺RU-13
   - 🇫🇷FR-01
-  - 🇽🇽XX-22
-  - 🇺🇸US-75
-  - 🇺🇸US-76
-  - 🇳🇱NL-09
+  - 🇽🇽XX-23
+  - 🇺🇸US-72
+  - 🇺🇸US-73
   - 🇹🇭TH-01
+  - 🇺🇸US-74
+  - 🇺🇸US-75
+  - 🇷🇺RU-08
+  - 🇯🇵JP-07
+  - 🇷🇺RU-09
+  - 🇨🇦CA-21
+  - 🇸🇪SE-01
+  - 🇺🇸US-76
+  - 🇽🇽XX-25
   - 🇺🇸US-77
+  - 🇩🇪DE-08
+  - 🇽🇽XX-26
   - 🇺🇸US-78
   - 🇺🇸US-79
-  - 🇷🇺RU-14
-  - 🇯🇵JP-07
-  - 🇷🇺RU-15
-  - 🇨🇦CA-20
-  - 🇺🇸US-80
-  - 🇸🇪SE-02
-  - 🇺🇸US-81
-  - 🇽🇽XX-24
-  - 🇽🇽XX-25
-  - 🇺🇸US-82
-  - 🇩🇪DE-15
-  - 🇽🇽XX-26
-  - 🇺🇸US-83
-  - 🇸🇬SG-01
-  - 🇺🇸US-84
-  - 🇭🇰HK-13
+  - 🇭🇰HK-10
   - 🇬🇧GB-11
   - 🇽🇽XX-28
-  - 🇩🇪DE-16
-  - 🇷🇺RU-16
+  - 🇩🇪DE-09
+  - 🇷🇺RU-10
   - 🇬🇧GB-12
+  - 🇭🇰HK-11
+  - 🇺🇸US-82
+  - 🇯🇵JP-08
+  - 🇺🇸US-83
+  - 🇺🇸US-84
+  - 🇯🇵JP-09
+  - 🇷🇺RU-11
+  - 🇫🇷FR-02
+  - 🇺🇸US-87
+  - 🇯🇵JP-10
+  - 🇺🇸US-88
+  - 🇺🇸US-89
+  - 🇽🇽XX-30
+  - 🇺🇸US-90
+  - 🇷🇺RU-12
+  - 🇫🇷FR-03
+  - 🇮🇷IR-01
+  - 🇺🇸US-91
+  - 🇷🇺RU-13
+  - 🇳🇱NL-07
+  - 🇺🇸US-93
+  - 🇺🇸US-94
+  - 🇪🇸ES-08
+  - 🇬🇧GB-13
+  - 🇺🇸US-96
+  - 🇸🇪SE-02
+  - 🇫🇷FR-04
 - name: 🎬 视频
   type: select
   proxies:
@@ -2942,135 +2977,131 @@ proxy-groups:
   - 🇳🇱NL-01
   - 🇺🇸US-02
   - 🇺🇸US-03
-  - 🇩🇪DE-01
+  - 🇨🇦CA-01
   - 🇺🇸US-06
   - 🇰🇷KR-01
+  - 🇧🇷BR-01
   - 🇪🇪EE-01
   - 🇵🇱PL-01
   - 🇳🇱NL-02
   - 🇺🇸US-08
-  - 🇰🇷KR-02
+  - 🇱🇻LV-01
   - 🇽🇽XX-02
   - 🇺🇸US-10
   - 🇯🇵JP-01
   - 🇨🇾CY-01
-  - 🇸🇪SE-01
+  - 🇷🇺RU-01
   - 🇷🇺RU-02
   - 🇽🇽XX-03
   - 🇨🇱CL-01
-  - 🇨🇦CA-01
-  - 🇩🇪DE-04
-  - 🇽🇽XX-04
-  - 🇩🇪DE-05
+  - 🇨🇦CA-02
   - 🇺🇸US-11
+  - 🇽🇽XX-04
+  - 🇩🇪DE-03
+  - 🇺🇸US-12
   - 🇽🇽XX-05
   - 🇽🇽XX-06
-  - 🇳🇬NG-01
+  - 🇽🇽XX-07
   - 🇳🇱NL-03
-  - 🇺🇸US-14
   - 🇺🇸US-15
-  - 🇩🇪DE-08
   - 🇺🇸US-16
-  - 🇽🇽XX-08
-  - 🇺🇸US-18
-  - 🇷🇺RU-03
-  - 🇦🇲AM-01
+  - 🇸🇬SG-01
+  - 🇺🇸US-17
   - 🇽🇽XX-09
-  - 🇩🇪DE-09
+  - 🇺🇸US-19
+  - 🇦🇲AM-01
+  - 🇽🇽XX-10
   - 🇫🇮FI-01
-  - 🇽🇽XX-11
   - 🇽🇽XX-12
-  - 🇦🇺AU-01
+  - 🇽🇽XX-13
   - 🇬🇧GB-02
-  - 🇺🇸US-22
   - 🇺🇸US-23
   - 🇺🇸US-24
   - 🇺🇸US-25
-  - 🇱🇹LT-01
-  - 🇨🇦CA-02
-  - 🇽🇽XX-14
-  - 🇺🇸US-28
-  - 🇳🇱NL-04
+  - 🇺🇸US-26
   - 🇨🇦CA-03
+  - 🇽🇽XX-15
+  - 🇺🇸US-29
   - 🇨🇦CA-04
-  - 🇷🇺RU-05
-  - 🇩🇪DE-11
-  - 🇺🇸US-34
-  - 🇨🇦CA-06
-  - 🇺🇸US-36
+  - 🇨🇦CA-05
+  - 🇺🇸US-35
   - 🇨🇦CA-07
-  - 🇺🇸US-38
-  - 🇦🇺AU-02
-  - 🇺🇸US-40
+  - 🇺🇸US-37
   - 🇨🇦CA-08
-  - 🇷🇺RU-07
+  - 🇺🇸US-39
+  - 🇺🇸US-41
+  - 🇨🇦CA-09
   - 🇬🇧GB-03
-  - 🇺🇸US-42
-  - 🇺🇸US-44
-  - 🇭🇰HK-06
+  - 🇺🇸US-43
   - 🇦🇪AE-01
-  - 🇳🇱NL-06
+  - 🇳🇱NL-05
   - 🇺🇸US-48
   - 🇯🇵JP-03
-  - 🇽🇽XX-18
-  - 🇨🇦CA-09
+  - 🇽🇽XX-19
+  - 🇨🇦CA-10
   - 🇯🇵JP-05
   - 🇯🇵JP-06
   - 🇺🇸US-50
-  - 🇽🇽XX-19
+  - 🇽🇽XX-20
   - 🇺🇸US-52
-  - 🇫🇮FI-06
-  - 🇳🇱NL-07
+  - 🇳🇱NL-06
   - 🇺🇸US-53
-  - 🇷🇺RU-08
   - 🇺🇸US-55
-  - 🇷🇺RU-09
+  - 🇷🇺RU-04
+  - 🇨🇦CA-14
   - 🇺🇸US-57
-  - 🇨🇦CA-13
   - 🇺🇸US-58
-  - 🇺🇸US-59
-  - 🇨🇦CA-15
+  - 🇨🇦CA-16
+  - 🇺🇸US-60
   - 🇺🇸US-61
-  - 🇺🇸US-62
+  - 🇧🇷BR-02
+  - 🇫🇮FI-03
   - 🇺🇸US-63
-  - 🇧🇷BR-01
-  - 🇺🇸US-65
-  - 🇫🇮FI-07
-  - 🇺🇸US-66
   - 🇪🇸ES-04
-  - 🇳🇱NL-08
-  - 🇨🇦CA-17
-  - 🇺🇸US-69
-  - 🇵🇱PL-02
-  - 🇩🇪DE-12
-  - 🇺🇸US-71
-  - 🇩🇪DE-13
-  - 🇺🇸US-73
   - 🇨🇦CA-18
-  - 🇵🇱PL-03
-  - 🇺🇸US-74
-  - 🇷🇺RU-13
+  - 🇺🇸US-66
+  - 🇩🇪DE-06
+  - 🇺🇸US-68
+  - 🇺🇸US-70
+  - 🇨🇦CA-19
+  - 🇺🇸US-71
   - 🇫🇷FR-01
-  - 🇽🇽XX-22
-  - 🇺🇸US-75
-  - 🇳🇱NL-09
+  - 🇽🇽XX-23
+  - 🇺🇸US-72
   - 🇹🇭TH-01
+  - 🇺🇸US-74
+  - 🇷🇺RU-08
+  - 🇷🇺RU-09
+  - 🇸🇪SE-01
   - 🇺🇸US-77
-  - 🇺🇸US-79
-  - 🇷🇺RU-14
-  - 🇷🇺RU-15
-  - 🇺🇸US-80
-  - 🇸🇪SE-02
-  - 🇽🇽XX-25
-  - 🇺🇸US-82
-  - 🇩🇪DE-15
+  - 🇩🇪DE-08
   - 🇽🇽XX-26
-  - 🇸🇬SG-01
-  - 🇺🇸US-84
-  - 🇭🇰HK-13
+  - 🇺🇸US-79
+  - 🇭🇰HK-10
   - 🇽🇽XX-28
-  - 🇩🇪DE-16
-  - 🇷🇺RU-16
+  - 🇩🇪DE-09
+  - 🇷🇺RU-10
+  - 🇭🇰HK-11
+  - 🇺🇸US-82
+  - 🇯🇵JP-08
+  - 🇺🇸US-83
+  - 🇯🇵JP-09
+  - 🇷🇺RU-11
+  - 🇺🇸US-87
+  - 🇯🇵JP-10
+  - 🇺🇸US-88
+  - 🇺🇸US-89
+  - 🇽🇽XX-30
+  - 🇺🇸US-90
+  - 🇷🇺RU-12
+  - 🇮🇷IR-01
+  - 🇺🇸US-91
+  - 🇷🇺RU-13
+  - 🇺🇸US-93
+  - 🇺🇸US-94
+  - 🇪🇸ES-08
+  - 🇺🇸US-96
+  - 🇸🇪SE-02
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3093,7 +3124,7 @@ proxy-groups:
   - 🇺🇸US-16
   - 🇺🇸US-17
   - 🇺🇸US-18
-  - 🇺🇸US-20
+  - 🇺🇸US-19
   - 🇺🇸US-21
   - 🇺🇸US-22
   - 🇺🇸US-23
@@ -3103,11 +3134,11 @@ proxy-groups:
   - 🇺🇸US-27
   - 🇺🇸US-28
   - 🇺🇸US-29
-  - 🇺🇸US-31
-  - 🇺🇸US-34
-  - 🇺🇸US-36
-  - 🇺🇸US-38
-  - 🇺🇸US-40
+  - 🇺🇸US-30
+  - 🇺🇸US-32
+  - 🇺🇸US-35
+  - 🇺🇸US-37
+  - 🇺🇸US-39
   - 🇺🇸US-41
   - 🇺🇸US-42
   - 🇺🇸US-43
@@ -3122,13 +3153,13 @@ proxy-groups:
   - 🇺🇸US-56
   - 🇺🇸US-57
   - 🇺🇸US-58
-  - 🇺🇸US-59
+  - 🇺🇸US-60
   - 🇺🇸US-61
   - 🇺🇸US-62
   - 🇺🇸US-63
-  - 🇺🇸US-64
   - 🇺🇸US-65
   - 🇺🇸US-66
+  - 🇺🇸US-67
   - 🇺🇸US-68
   - 🇺🇸US-69
   - 🇺🇸US-70
@@ -3141,11 +3172,17 @@ proxy-groups:
   - 🇺🇸US-77
   - 🇺🇸US-78
   - 🇺🇸US-79
-  - 🇺🇸US-80
-  - 🇺🇸US-81
   - 🇺🇸US-82
   - 🇺🇸US-83
   - 🇺🇸US-84
+  - 🇺🇸US-87
+  - 🇺🇸US-88
+  - 🇺🇸US-89
+  - 🇺🇸US-90
+  - 🇺🇸US-91
+  - 🇺🇸US-93
+  - 🇺🇸US-94
+  - 🇺🇸US-96
 - name: 🇽🇽 XX
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3158,22 +3195,23 @@ proxy-groups:
   - 🇽🇽XX-04
   - 🇽🇽XX-05
   - 🇽🇽XX-06
-  - 🇽🇽XX-08
+  - 🇽🇽XX-07
   - 🇽🇽XX-09
-  - 🇽🇽XX-11
+  - 🇽🇽XX-10
   - 🇽🇽XX-12
   - 🇽🇽XX-13
   - 🇽🇽XX-14
-  - 🇽🇽XX-16
+  - 🇽🇽XX-15
   - 🇽🇽XX-17
   - 🇽🇽XX-18
   - 🇽🇽XX-19
   - 🇽🇽XX-20
-  - 🇽🇽XX-22
-  - 🇽🇽XX-24
+  - 🇽🇽XX-21
+  - 🇽🇽XX-23
   - 🇽🇽XX-25
   - 🇽🇽XX-26
   - 🇽🇽XX-28
+  - 🇽🇽XX-30
 - name: 🇨🇦 加拿大
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3184,7 +3222,7 @@ proxy-groups:
   - 🇨🇦CA-02
   - 🇨🇦CA-03
   - 🇨🇦CA-04
-  - 🇨🇦CA-06
+  - 🇨🇦CA-05
   - 🇨🇦CA-07
   - 🇨🇦CA-08
   - 🇨🇦CA-09
@@ -3194,30 +3232,11 @@ proxy-groups:
   - 🇨🇦CA-13
   - 🇨🇦CA-14
   - 🇨🇦CA-15
-  - 🇨🇦CA-17
+  - 🇨🇦CA-16
   - 🇨🇦CA-18
   - 🇨🇦CA-19
   - 🇨🇦CA-20
-- name: 🇩🇪 德国
-  type: url-test
-  url: https://www.youtube.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇩🇪DE-01
-  - 🇩🇪DE-02
-  - 🇩🇪DE-03
-  - 🇩🇪DE-04
-  - 🇩🇪DE-05
-  - 🇩🇪DE-06
-  - 🇩🇪DE-08
-  - 🇩🇪DE-09
-  - 🇩🇪DE-11
-  - 🇩🇪DE-12
-  - 🇩🇪DE-13
-  - 🇩🇪DE-14
-  - 🇩🇪DE-15
-  - 🇩🇪DE-16
+  - 🇨🇦CA-21
 - name: 🇷🇺 俄罗斯
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3233,40 +3252,9 @@ proxy-groups:
   - 🇷🇺RU-08
   - 🇷🇺RU-09
   - 🇷🇺RU-10
+  - 🇷🇺RU-11
   - 🇷🇺RU-12
   - 🇷🇺RU-13
-  - 🇷🇺RU-14
-  - 🇷🇺RU-15
-  - 🇷🇺RU-16
-- name: 🇳🇱 荷兰
-  type: url-test
-  url: https://www.youtube.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇳🇱NL-01
-  - 🇳🇱NL-02
-  - 🇳🇱NL-03
-  - 🇳🇱NL-04
-  - 🇳🇱NL-05
-  - 🇳🇱NL-06
-  - 🇳🇱NL-07
-  - 🇳🇱NL-08
-  - 🇳🇱NL-09
-- name: 🇭🇰 香港
-  type: url-test
-  url: https://www.youtube.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇭🇰HK-01
-  - 🇭🇰HK-02
-  - 🇭🇰HK-03
-  - 🇭🇰HK-04
-  - 🇭🇰HK-05
-  - 🇭🇰HK-06
-  - 🇭🇰HK-10
-  - 🇭🇰HK-13
 - name: 🇯🇵 日本
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3280,6 +3268,50 @@ proxy-groups:
   - 🇯🇵JP-05
   - 🇯🇵JP-06
   - 🇯🇵JP-07
+  - 🇯🇵JP-08
+  - 🇯🇵JP-09
+  - 🇯🇵JP-10
+- name: 🇩🇪 德国
+  type: url-test
+  url: https://www.youtube.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇩🇪DE-01
+  - 🇩🇪DE-02
+  - 🇩🇪DE-03
+  - 🇩🇪DE-04
+  - 🇩🇪DE-06
+  - 🇩🇪DE-07
+  - 🇩🇪DE-08
+  - 🇩🇪DE-09
+- name: 🇭🇰 香港
+  type: url-test
+  url: https://www.youtube.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇭🇰HK-01
+  - 🇭🇰HK-02
+  - 🇭🇰HK-03
+  - 🇭🇰HK-04
+  - 🇭🇰HK-05
+  - 🇭🇰HK-07
+  - 🇭🇰HK-10
+  - 🇭🇰HK-11
+- name: 🇳🇱 荷兰
+  type: url-test
+  url: https://www.youtube.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇳🇱NL-01
+  - 🇳🇱NL-02
+  - 🇳🇱NL-03
+  - 🇳🇱NL-04
+  - 🇳🇱NL-05
+  - 🇳🇱NL-06
+  - 🇳🇱NL-07
 - name: 🇬🇧 英国
   type: url-test
   url: https://www.youtube.com/generate_204
@@ -3291,14 +3323,16 @@ proxy-groups:
   - 🇬🇧GB-03
   - 🇬🇧GB-11
   - 🇬🇧GB-12
-- name: 🇮🇪 爱尔兰
+  - 🇬🇧GB-13
+- name: 🇫🇷 法国
   type: url-test
   url: https://www.youtube.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇮🇪IE-01
-  - 🇮🇪IE-02
-  - 🇮🇪IE-03
+  - 🇫🇷FR-01
+  - 🇫🇷FR-02
+  - 🇫🇷FR-03
+  - 🇫🇷FR-04
 rules:
 - MATCH,🚀 节点选择
